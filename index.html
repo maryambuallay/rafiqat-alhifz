@@ -101,7 +101,6 @@
     <!-- ==================== 1. الشريط العلوي الثابت ==================== -->
     <header class="sticky top-0 z-40 bg-gradient-to-l from-uniform-900 via-uniform-800 to-emerald-900 text-white shadow-lg border-b-2 border-gold-400">
         <div class="max-w-7xl mx-auto px-3 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
-            <!-- الهوية المدرسية وشعار رفيقة الحفظ -->
             <div class="flex items-center gap-3">
                 <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-gold-400 to-gold-600 text-uniform-900 flex items-center justify-center font-extrabold text-xl shadow-md">
                     📖
@@ -110,14 +109,16 @@
                     <div class="flex items-center gap-2 flex-wrap">
                         <h1 class="text-lg sm:text-2xl font-extrabold tracking-tight text-white">رفيقة الحفظ</h1>
                         <span class="px-2.5 py-0.5 rounded-full bg-white/15 border border-gold-400/50 text-gold-300 text-[11px] sm:text-xs font-bold">
-                            الفصل الدراسي الأول
+                            الفصلان الأول والثاني
+                        </span>
+                        <span id="sync-status-pill" class="px-2.5 py-0.5 rounded-full bg-emerald-500/25 border border-emerald-300/50 text-emerald-100 text-[11px] font-bold">
+                            ☁️ مزامنة سحابية نشطة
                         </span>
                     </div>
                     <p class="text-xs sm:text-sm text-amber-100 font-semibold">مدرسة مدينة عيسى الابتدائية الإعدادية للبنات</p>
                 </div>
             </div>
 
-            <!-- روابط التنقل السريع -->
             <nav class="flex items-center gap-1.5 sm:gap-2 overflow-x-auto max-w-full py-0.5" aria-label="التنقل السريع">
                 <button type="button" onclick="navigateTo('home')" id="nav-home" class="nav-btn px-3 py-1.5 rounded-xl text-xs sm:text-sm font-bold transition bg-white/25 ring-2 ring-gold-400 text-white hover:bg-white/30 whitespace-nowrap">
                     🏠 بوابة الطالبة
@@ -146,7 +147,6 @@
             <div class="bg-white/95 backdrop-blur rounded-3xl shadow-xl border border-uniform-200 overflow-hidden">
                 <div class="grid grid-cols-1 lg:grid-cols-12 items-center gap-6 p-6 sm:p-10">
 
-                    <!-- العمود الأيمن: الترحيب ونموذج دخول الطالبة -->
                     <div class="lg:col-span-7 space-y-6">
                         <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs sm:text-sm font-bold">
                             <span>✨</span>
@@ -158,10 +158,9 @@
                         </h2>
 
                         <p class="text-uniform-600 text-base sm:text-lg leading-relaxed">
-                            منصة تفاعلية لدعم حفظ وتسميع مقاطع القرآن الكريم المقررة للفصل الدراسي الأول مع الاستماع للقراء، والتدريب بالإخفاء والتلميحات، والتسميع الصوتي المستمر.
+                            منصة تفاعلية لدعم حفظ وتسميع مقاطع القرآن الكريم المقررة للفصلين الدراسيين الأول والثاني مع الاستماع للقراء، والتدريب بالإخفاء والتلميحات، والتسميع الصوتي المستمر.
                         </p>
 
-                        <!-- بطاقة تسجيل دخول الطالبة -->
                         <div class="bg-uniform-50 border-2 border-uniform-200 rounded-2xl p-5 sm:p-6 shadow-inner space-y-4">
                             <div class="flex items-center justify-between flex-wrap gap-2">
                                 <h3 class="text-lg font-extrabold text-uniform-800 flex items-center gap-2">
@@ -205,7 +204,7 @@
                         </div>
                     </div>
 
-                    <!-- العمود الأيسر: الشخصية الكرتونية SVG لطالبة محجبة بالمريول المدرسي البني -->
+                    <!-- الشخصية الكرتونية SVG لطالبة محجبة بالمريول المدرسي البني -->
                     <div class="lg:col-span-5 flex flex-col items-center justify-center">
                         <div class="relative w-full max-w-sm bg-gradient-to-b from-amber-50 via-uniform-50 to-emerald-50 rounded-3xl p-4 border-2 border-gold-400/50 shadow-md flex flex-col items-center">
                             <svg class="w-64 h-64 sm:w-72 sm:h-72 character-float" viewBox="0 0 320 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="طالبة محجبة ترتدي المريول المدرسي البني وتحمل المصحف">
@@ -239,11 +238,9 @@
                                 </g>
                                 <path d="M244 42 C236 44, 232 53, 236 61 C240 69, 249 71, 256 67 C249 67, 244 62, 243 55 C242 49, 245 44, 244 42 Z" fill="#f59e0b"/>
 
-                                <!-- الذراعان المتناسقتان (اثنتان فقط) -->
                                 <path d="M104 186 C86 196, 82 222, 98 236 L118 228 L116 194 Z" fill="#ffffff" stroke="#d6c5bc" stroke-width="2"/>
                                 <path d="M216 186 C234 196, 238 222, 222 236 L202 228 L204 194 Z" fill="#ffffff" stroke="#d6c5bc" stroke-width="2"/>
 
-                                <!-- المريول المدرسي البني -->
                                 <path d="M112 182 L208 182 L224 282 C224 288, 218 292, 210 292 L110 292 C102 292, 96 288, 96 282 Z" fill="url(#brownUniform)"/>
                                 <path d="M132 182 L160 214 L188 182 Z" fill="#ffffff"/>
                                 <line x1="132" y1="182" x2="132" y2="290" stroke="#422211" stroke-width="1.5" opacity="0.4"/>
@@ -251,12 +248,10 @@
                                 <circle cx="132" cy="196" r="3" fill="#fbbf24"/>
                                 <circle cx="188" cy="196" r="3" fill="#fbbf24"/>
 
-                                <!-- الحجاب المدرسي -->
                                 <path d="M106 116 C106 76, 214 76, 214 116 C218 152, 212 188, 194 202 C176 212, 144 212, 126 202 C108 188, 102 152, 106 116 Z" fill="url(#hijabGrad)" stroke="#d6c5bc" stroke-width="2.5"/>
                                 <path d="M122 118 C122 92, 198 92, 198 118 C198 152, 184 174, 160 174 C136 174, 122 152, 122 118 Z" fill="#fde2cc"/>
                                 <path d="M123 116 C134 103, 186 103, 197 116 C188 94, 132 94, 123 116 Z" fill="#e7dcd5"/>
 
-                                <!-- ملامح الوجه -->
                                 <path d="M136 121 Q144 117 151 121" stroke="#5a341f" stroke-width="2.5" stroke-linecap="round" fill="none"/>
                                 <path d="M169 121 Q176 117 184 121" stroke="#5a341f" stroke-width="2.5" stroke-linecap="round" fill="none"/>
 
@@ -274,7 +269,6 @@
                                 <path d="M159 138 Q157 143 161 144" stroke="#d49a73" stroke-width="2" stroke-linecap="round" fill="none"/>
                                 <path d="M150 153 Q160 162 170 153" stroke="#b5524c" stroke-width="2.8" stroke-linecap="round" fill="none"/>
 
-                                <!-- المصحف المفتوح -->
                                 <g transform="translate(114, 212)">
                                     <rect x="0" y="6" width="92" height="58" rx="6" fill="url(#quranCover)" stroke="#fbbf24" stroke-width="2"/>
                                     <path d="M6 10 Q27 6 46 12 Q65 6 86 10 L86 58 Q65 54 46 60 Q27 54 6 58 Z" fill="#fffdf7"/>
@@ -287,7 +281,6 @@
                                     <line x1="58" y1="40" x2="78" y2="40" stroke="#047857" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
                                 </g>
 
-                                <!-- اليدان الاثنتان فقط -->
                                 <ellipse cx="114" cy="240" rx="10" ry="8" fill="#fde2cc" stroke="#e0b899" stroke-width="1.5"/>
                                 <ellipse cx="206" cy="240" rx="10" ry="8" fill="#fde2cc" stroke="#e0b899" stroke-width="1.5"/>
                             </svg>
@@ -300,7 +293,6 @@
                 </div>
             </div>
 
-            <!-- بطاقات سريعة لمزايا رفيقة الحفظ -->
             <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
                 <div class="bg-white rounded-2xl p-5 border border-uniform-200 shadow-sm flex items-start gap-4">
                     <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center text-2xl shrink-0">🎧</div>
@@ -329,7 +321,6 @@
         <!-- ==================== القسم 2: شاشة المقاطع والتدريب والتسميع ==================== -->
         <section id="view-practice" class="hidden space-y-6">
 
-            <!-- شريط معلومات الطالبة الحالية وفلتر الصف -->
             <div class="bg-white rounded-2xl p-4 sm:p-5 border border-uniform-200 shadow-sm flex flex-wrap items-center justify-between gap-4">
                 <div class="flex items-center gap-3">
                     <div class="w-11 h-11 rounded-full bg-uniform-700 text-amber-100 flex items-center justify-center font-extrabold text-lg">
@@ -346,7 +337,14 @@
                 </div>
 
                 <div class="flex flex-wrap items-center gap-2">
-                    <label for="practice-grade-filter" class="text-xs sm:text-sm font-bold text-uniform-700">تصفية حسب الصف:</label>
+                    <label for="practice-term-filter" class="text-xs sm:text-sm font-bold text-uniform-700">الفصل:</label>
+                    <select id="practice-term-filter" onchange="renderSegmentsList()" class="px-3 py-2 rounded-xl border border-uniform-200 bg-uniform-50 text-sm font-bold text-uniform-800 focus:outline-none focus:border-emerald-700">
+                        <option value="all">جميع الفصول</option>
+                        <option value="1">الفصل الأول</option>
+                        <option value="2">الفصل الثاني</option>
+                    </select>
+
+                    <label for="practice-grade-filter" class="text-xs sm:text-sm font-bold text-uniform-700">الصف:</label>
                     <select id="practice-grade-filter" onchange="renderSegmentsList()" class="px-3 py-2 rounded-xl border border-uniform-200 bg-uniform-50 text-sm font-bold text-uniform-800 focus:outline-none focus:border-emerald-700">
                         <option value="all">جميع الصفوف</option>
                         <option value="سادس ابتدائي">سادس ابتدائي</option>
@@ -354,46 +352,40 @@
                         <option value="ثاني إعدادي">ثاني إعدادي</option>
                         <option value="ثالث إعدادي">ثالث إعدادي</option>
                     </select>
+
                     <button type="button" onclick="navigateTo('home')" class="px-3 py-2 rounded-xl bg-uniform-100 hover:bg-uniform-200 text-uniform-800 text-xs sm:text-sm font-bold transition">
                         تغيير الطالبة / مسح الاسم
                     </button>
                 </div>
             </div>
 
-            <!-- قائمة المقاطع المقررة -->
             <div>
                 <h3 class="text-lg font-extrabold text-uniform-800 mb-3 flex items-center gap-2">
                     <span>📚</span>
-                    <span>المقاطع القرآنية المقررة للفصل الدراسي الأول:</span>
+                    <span>المقاطع القرآنية المقررة للفصلين الأول والثاني:</span>
                 </h3>
-                <div id="segments-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-                    <!-- يتم تعبئتها ديناميكياً -->
-                </div>
+                <div id="segments-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
             </div>
 
-            <!-- مساحة العمل التفاعلية للمقطع المختار -->
             <div id="workspace-container" class="hidden bg-white rounded-3xl border-2 border-uniform-200 shadow-xl overflow-hidden">
-                <!-- رأس المقطع -->
                 <div class="bg-gradient-to-l from-uniform-800 to-emerald-900 text-white p-5 sm:p-6 flex flex-wrap items-center justify-between gap-4">
                     <div>
-                        <div class="flex items-center gap-2">
+                        <div class="flex items-center gap-2 flex-wrap">
                             <span id="ws-grade-badge" class="px-3 py-0.5 rounded-full bg-gold-500/20 border border-gold-400 text-gold-300 text-xs font-bold"></span>
+                            <span id="ws-term-badge" class="px-3 py-0.5 rounded-full bg-white/15 border border-white/30 text-amber-100 text-xs font-bold"></span>
                             <span id="ws-custom-badge" class="hidden px-2.5 py-0.5 rounded-full bg-emerald-500/30 text-emerald-200 text-xs font-bold">مقطع مضاف</span>
                         </div>
                         <h2 id="ws-title" class="text-2xl sm:text-3xl font-extrabold mt-1 font-quran">سورة الحاقة (1 - 10)</h2>
                     </div>
 
-                    <!-- مؤشر إنجاز الطالبة في هذا المقطع -->
                     <div class="bg-white/10 backdrop-blur rounded-2xl px-4 py-2.5 border border-white/20 text-right">
                         <p class="text-xs text-amber-200">أعلى درجة تسميع لكِ في هذا المقطع:</p>
                         <p id="ws-best-score" class="text-xl font-extrabold text-gold-400">لم يتم التسميع بعد</p>
                     </div>
                 </div>
 
-                <!-- شريط أدوات الاستماع والتكرار -->
                 <div class="bg-uniform-50 border-b border-uniform-200 p-4 sm:p-5 space-y-4">
                     <div class="flex flex-wrap items-center justify-between gap-4">
-                        <!-- اختيار القارئ والتكرار -->
                         <div class="flex flex-wrap items-center gap-3">
                             <div>
                                 <label for="reciter-select" class="block text-xs font-bold text-uniform-700 mb-1">🎙️ القارئ:</label>
@@ -416,7 +408,6 @@
                             </div>
                         </div>
 
-                        <!-- أزرار التحكم بالصوت -->
                         <div class="flex flex-wrap items-center gap-2">
                             <button type="button" onclick="playPrevAyah()" class="px-3 py-2.5 rounded-xl bg-white hover:bg-uniform-100 border border-uniform-300 text-uniform-800 font-bold text-sm transition" title="الآية السابقة">
                                 ⏭️ السابقة
@@ -434,14 +425,12 @@
                         </div>
                     </div>
 
-                    <!-- شريط حالة التشغيل الصوتي -->
                     <div id="audio-status-bar" class="hidden bg-white rounded-xl px-4 py-2 border border-emerald-200 flex items-center justify-between text-xs sm:text-sm text-emerald-900">
                         <span id="audio-status-text" class="font-bold">جاري التلاوة...</span>
                         <span id="audio-repeat-counter" class="px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 font-bold"></span>
                     </div>
                 </div>
 
-                <!-- شريط أدوات التدرب على الحفظ والإخفاء -->
                 <div class="bg-amber-50/70 border-b border-uniform-200 p-4 flex flex-wrap items-center justify-between gap-3">
                     <div class="flex items-center gap-2 text-sm font-extrabold text-uniform-800">
                         <span>🧠</span>
@@ -463,109 +452,73 @@
                     </div>
                 </div>
 
-                <!-- منطقة عرض الآيات القرآنية -->
-                <div class="p-6 sm:p-10 bg-[#fffdf9] min-h-[240px]">
-                    <div id="ayahs-loading" class="hidden flex flex-col items-center justify-center py-12 space-y-3">
-                        <div class="w-10 h-10 border-4 border-emerald-700 border-t-transparent rounded-full animate-spin"></div>
-                        <p class="text-uniform-700 font-bold">جاري جلب الآيات الكريمة والتلاوة الصوتية...</p>
-                    </div>
-
-                    <div id="bismillah-banner" class="hidden text-center mb-6 pb-4 border-b border-amber-200/70">
-                        <p class="quran-text text-2xl sm:text-3xl font-bold text-uniform-800">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
-                    </div>
-
-                    <div id="ayahs-display" class="quran-text text-2xl sm:text-3xl text-uniform-900 text-justify leading-loose select-none"></div>
-                    <p id="hide-helper-note" class="hidden text-center text-xs text-uniform-500 mt-4 font-bold">
-                        💡 اضغطي على أي كلمة أو آية مخفية لكشفها والتحقق من حفظكِ
-                    </p>
+                <div id="verses-container" class="p-5 sm:p-8 space-y-4 bg-[#fffdf9]">
+                    <div class="text-center py-10 text-uniform-600 font-bold">جاري تحميل الآيات الكريمة...</div>
                 </div>
 
-                <!-- ==================== وحدة التسميع الذكي (الصوتي والكتابي) ==================== -->
-                <div class="bg-uniform-50 border-t-2 border-uniform-200 p-5 sm:p-8 space-y-5">
+                <div class="bg-gradient-to-b from-uniform-50 to-white border-t-2 border-uniform-200 p-5 sm:p-8 space-y-5">
                     <div class="flex flex-wrap items-center justify-between gap-3">
                         <div>
                             <h3 class="text-xl font-extrabold text-uniform-900 flex items-center gap-2">
-                                <span>🎤</span>
-                                <span>اختبار التسميع الذكي وتصحيح الأخطاء</span>
+                                <span>🎙️</span>
+                                <span>منطقة التسميع الصوتي والكتابي للمقطع</span>
                             </h3>
                             <p class="text-xs sm:text-sm text-uniform-600 mt-0.5">
-                                سمّعي المقطع بصوتكِ (يستمر الاستماع تلقائياً حتى عند التوقف القصير) أو استخدمي التسميع الكتابي الاحتياطي.
+                                اضغطي «بدء التسميع الصوتي» للتسميع المستمر بالصوت، أو اكتبِي/عدّلي النص في المربع ثم اضغطي «تقييم التسميع وحفظ النتيجة».
                             </p>
                         </div>
 
-                        <div class="flex bg-white p-1 rounded-xl border border-uniform-200">
-                            <button type="button" onclick="switchRecitationTab('voice')" id="tab-voice" class="px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-bold bg-emerald-700 text-white transition">
-                                🎙️ التسميع الصوتي
+                        <div class="flex flex-wrap items-center gap-2.5">
+                            <button type="button" id="btn-toggle-recitation" onclick="toggleVoiceRecitation()" class="px-5 py-3 rounded-2xl bg-rose-600 hover:bg-rose-700 text-white font-extrabold text-sm sm:text-base shadow-md transition flex items-center gap-2">
+                                <span id="rec-icon">🎙️</span>
+                                <span id="rec-label">بدء التسميع الصوتي</span>
                             </button>
-                            <button type="button" onclick="switchRecitationTab('text')" id="tab-text" class="px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-bold text-uniform-700 hover:bg-uniform-100 transition">
-                                ⌨️ التسميع الكتابي
+                            <button type="button" onclick="evaluateCurrentRecitation()" class="px-5 py-3 rounded-2xl bg-emerald-700 hover:bg-emerald-800 text-white font-extrabold text-sm sm:text-base shadow-md transition flex items-center gap-2">
+                                <span>✅</span>
+                                <span>تقييم التسميع وحفظ النتيجة</span>
+                            </button>
+                            <button type="button" onclick="resetRecitationArea()" class="px-4 py-3 rounded-2xl bg-white hover:bg-uniform-100 border border-uniform-300 text-uniform-800 font-bold text-sm transition">
+                                🧹 مسح المحاولة
                             </button>
                         </div>
                     </div>
 
-                    <!-- التبويب 1: التسميع الصوتي -->
-                    <div id="recitation-voice-panel" class="space-y-4">
-                        <div class="flex flex-wrap items-center gap-3">
-                            <button type="button" id="btn-start-recite" onclick="startVoiceRecitation()" class="px-6 py-3 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-extrabold text-sm sm:text-base shadow-md transition flex items-center gap-2">
-                                <span>🎙️</span>
-                                <span>بدء التسميع الصوتي</span>
-                            </button>
-                            <button type="button" id="btn-stop-recite" onclick="stopVoiceRecitation()" class="hidden px-6 py-3 rounded-xl bg-red-600 hover:bg-red-700 text-white font-extrabold text-sm sm:text-base shadow-md recording-pulse transition flex items-center gap-2">
-                                <span>⏹️</span>
-                                <span>إنهاء التسميع</span>
-                            </button>
-                            <button type="button" onclick="resetRecitationArea()" class="px-4 py-3 rounded-xl bg-white hover:bg-uniform-100 border border-uniform-300 text-uniform-700 font-bold text-sm transition">
-                                🔄 مسح المحاولة
-                            </button>
-                        </div>
+                    <div id="speech-support-note" class="hidden bg-amber-50 border border-amber-300 rounded-xl p-3 text-xs sm:text-sm text-amber-900 font-semibold"></div>
 
-                        <div id="mic-status-box" class="hidden bg-red-50 border border-red-200 rounded-xl p-3 flex items-center gap-3 text-red-800 text-sm font-bold">
-                            <span class="w-3 h-3 rounded-full bg-red-600 animate-ping"></span>
-                            <span>الميكروفون نشط ويستمع لتلاوتكِ باستمرار... اضغطي «إنهاء التسميع» عند الانتهاء.</span>
-                        </div>
-
-                        <div class="bg-white rounded-2xl p-4 border border-uniform-200 min-h-[90px]">
-                            <p class="text-xs font-bold text-uniform-500 mb-1">النص المسموع من تلاوتكِ:</p>
-                            <p id="live-transcript-display" class="quran-text text-xl sm:text-2xl text-uniform-800 leading-relaxed">
-                                <span class="text-gray-400 font-sans text-sm">سيظهر كلامكِ هنا فور بدء التسميع...</span>
-                            </p>
-                        </div>
+                    <div>
+                        <label for="recitation-transcript" class="block text-sm font-bold text-uniform-800 mb-2">
+                            النص المسمّع / المكتوب (يمكنكِ التسميع بالصوت أو الكتابة أو التعديل يدوياً قبل التقييم):
+                        </label>
+                        <textarea id="recitation-transcript" rows="4" dir="rtl" placeholder="ستظهر هنا الكلمات المنطوقة أثناء التسميع الصوتي المستمر، أو يمكنكِ كتابة المقطع هنا..."
+                                  class="w-full p-4 rounded-2xl border-2 border-uniform-200 bg-white focus:border-emerald-700 focus:outline-none font-quran text-xl leading-relaxed text-uniform-900 shadow-inner"></textarea>
                     </div>
 
-                    <!-- التبويب 2: التسميع الكتابي الاحتياطي -->
-                    <div id="recitation-text-panel" class="hidden space-y-3">
-                        <label for="written-recitation-input" class="block text-sm font-bold text-uniform-800">اكتبي الآيات الكريمة من حفظكِ:</label>
-                        <textarea id="written-recitation-input" rows="4" placeholder="اكتبي نص المقطع القرآني هنا..."
-                                  class="w-full p-4 rounded-2xl border-2 border-uniform-200 bg-white focus:border-emerald-700 focus:outline-none quran-text text-xl sm:text-2xl"></textarea>
-                        <button type="button" onclick="evaluateWrittenRecitation()" class="px-6 py-3 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-extrabold text-sm sm:text-base shadow transition">
-                            ✅ تصحيح التسميع الكتابي
-                        </button>
-                    </div>
-
-                    <!-- بطاقة نتيجة التسميع وتحديد الأخطاء -->
-                    <div id="recitation-result-card" class="hidden bg-white rounded-2xl p-5 sm:p-6 border-2 border-emerald-200 shadow-md space-y-4">
+                    <div id="evaluation-result-card" class="hidden rounded-2xl border-2 border-emerald-200 bg-white p-5 sm:p-6 shadow-md space-y-4">
                         <div class="flex flex-wrap items-center justify-between gap-4 border-b border-uniform-100 pb-4">
                             <div>
-                                <h4 class="text-lg font-extrabold text-uniform-900">📊 تقرير التسميع وتحديد الكلمات</h4>
-                                <p id="result-feedback-msg" class="text-sm text-uniform-700 font-semibold mt-0.5"></p>
+                                <span class="text-xs font-bold text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full">نتيجة التقييم الفوري</span>
+                                <h4 id="eval-feedback-title" class="text-xl font-extrabold text-uniform-900 mt-2"></h4>
+                                <p id="eval-feedback-subtitle" class="text-sm text-uniform-600"></p>
                             </div>
-                            <div class="text-center bg-emerald-50 px-5 py-2.5 rounded-2xl border border-emerald-200">
-                                <span class="block text-xs font-bold text-emerald-700">نسبة الدقة</span>
-                                <span id="result-accuracy-score" class="text-3xl font-extrabold text-emerald-800">0%</span>
+                            <div class="text-center bg-emerald-50 border border-emerald-200 rounded-2xl px-6 py-3">
+                                <p class="text-xs font-bold text-emerald-800">نسبة الدقة</p>
+                                <p id="eval-score-percent" class="text-3xl sm:text-4xl font-extrabold text-emerald-700">0%</p>
                             </div>
                         </div>
 
-                        <div>
-                            <div class="flex flex-wrap items-center gap-4 text-xs font-bold mb-2">
-                                <span class="inline-flex items-center gap-1.5 text-emerald-800">
-                                    <span class="w-3 h-3 rounded bg-emerald-200 border border-emerald-500 inline-block"></span> كلمة صحيحة
-                                </span>
-                                <span class="inline-flex items-center gap-1.5 text-red-700">
-                                    <span class="w-3 h-3 rounded bg-red-200 border border-red-500 inline-block"></span> كلمة خطأ أو فائتة
-                                </span>
-                            </div>
-                            <div id="result-words-diff" class="quran-text text-xl sm:text-2xl leading-loose p-4 rounded-xl bg-uniform-50 border border-uniform-200"></div>
+                        <div class="flex flex-wrap items-center gap-4 text-xs font-bold">
+                            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-100 text-emerald-900">
+                                <span class="w-2.5 h-2.5 rounded-full bg-emerald-600"></span> كلمة صحيحة
+                            </span>
+                            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-red-100 text-red-900">
+                                <span class="w-2.5 h-2.5 rounded-full bg-red-600"></span> كلمة غير مطابقة أو خطأ
+                            </span>
+                            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-100 text-amber-900">
+                                <span class="w-2.5 h-2.5 rounded-full bg-amber-500"></span> كلمة فائتة (تلميح)
+                            </span>
                         </div>
+
+                        <div id="eval-word-breakdown" class="p-4 rounded-2xl bg-uniform-50 border border-uniform-200 font-quran text-2xl leading-loose flex flex-wrap gap-2"></div>
                     </div>
                 </div>
             </div>
@@ -573,125 +526,149 @@
 
         <!-- ==================== القسم 3: لوحة الإحصائيات وقياس الأثر ==================== -->
         <section id="view-stats" class="hidden space-y-6">
-            <div class="bg-white rounded-3xl p-6 sm:p-8 border border-uniform-200 shadow-lg space-y-6">
-                <div class="flex flex-wrap items-center justify-between gap-4 border-b border-uniform-100 pb-4">
-                    <div>
-                        <h2 class="text-2xl font-extrabold text-uniform-900 flex items-center gap-2">
-                            <span>📊</span>
-                            <span>لوحة الإحصائيات وقياس الأثر — رفيقة الحفظ</span>
-                        </h2>
-                        <p class="text-sm text-uniform-600 mt-1">مؤشرات حية تبدأ من الصفر الفعلي وتقيس أثر التدريب بمقارنة الأداء القبلي بالنتائج الأعلى المحققة.</p>
-                    </div>
-                    <span class="px-3 py-1.5 rounded-xl bg-emerald-50 text-emerald-800 border border-emerald-200 text-xs font-bold">
-                        بيانات حية ومباشرة
-                    </span>
+            <div class="bg-white rounded-3xl p-5 sm:p-7 border border-uniform-200 shadow-md flex flex-wrap items-center justify-between gap-4">
+                <div>
+                    <h2 class="text-2xl font-extrabold text-uniform-900 flex items-center gap-2">
+                        <span>📊</span>
+                        <span>الإحصائيات وقياس الأثر</span>
+                    </h2>
+                    <p class="text-sm text-uniform-600 mt-1">
+                        متابعة شاملة لتفاعل الطالبات ومعدلات الإتقان في مقاطع «رفيقة الحفظ» عبر جميع الأجهزة.
+                    </p>
                 </div>
 
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-                    <div class="bg-uniform-50 rounded-2xl p-5 border border-uniform-200">
-                        <p class="text-xs font-bold text-uniform-600">👁️ عدد الزيارات</p>
-                        <p id="stat-visits" class="text-3xl font-extrabold text-uniform-900 mt-2">0</p>
-                        <p class="text-xs text-uniform-500 mt-1">زيارة فعلية للمنصة</p>
-                    </div>
+                <div class="flex flex-wrap items-center gap-2">
+                    <label for="stats-grade-filter" class="text-xs sm:text-sm font-bold text-uniform-700">تصفية حسب الصف:</label>
+                    <select id="stats-grade-filter" onchange="renderStatisticsDashboard()" class="px-3.5 py-2 rounded-xl border border-uniform-300 bg-uniform-50 text-sm font-bold text-uniform-900">
+                        <option value="all">جميع الصفوف</option>
+                        <option value="سادس ابتدائي">سادس ابتدائي</option>
+                        <option value="أول إعدادي">أول إعدادي</option>
+                        <option value="ثاني إعدادي">ثاني إعدادي</option>
+                        <option value="ثالث إعدادي">ثالث إعدادي</option>
+                    </select>
+                    <button type="button" onclick="syncFromCloud(true)" class="px-3.5 py-2 rounded-xl bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 text-emerald-800 text-xs sm:text-sm font-bold transition">
+                        🔄 تحديث من السحابة
+                    </button>
+                </div>
+            </div>
 
-                    <div class="bg-emerald-50 rounded-2xl p-5 border border-emerald-200">
-                        <p class="text-xs font-bold text-emerald-700">👩‍🎓 عدد الطالبات المسجلات</p>
-                        <p id="stat-students" class="text-3xl font-extrabold text-emerald-900 mt-2">0</p>
-                        <p class="text-xs text-emerald-600 mt-1">بعد توحيد الهوية ومنع التكرار</p>
-                    </div>
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="bg-white rounded-2xl p-5 border border-uniform-200 shadow-sm">
+                    <p class="text-xs font-bold text-uniform-500">إجمالي الطالبات المسجلات</p>
+                    <p id="kpi-total-students" class="text-3xl font-extrabold text-uniform-900 mt-1">0</p>
+                    <p class="text-xs text-emerald-700 font-semibold mt-1">طالبة نشطة</p>
+                </div>
+                <div class="bg-white rounded-2xl p-5 border border-uniform-200 shadow-sm">
+                    <p class="text-xs font-bold text-uniform-500">إجمالي محاولات التسميع</p>
+                    <p id="kpi-total-attempts" class="text-3xl font-extrabold text-emerald-700 mt-1">0</p>
+                    <p class="text-xs text-uniform-600 font-semibold mt-1">محاولة مسجلة</p>
+                </div>
+                <div class="bg-white rounded-2xl p-5 border border-uniform-200 shadow-sm">
+                    <p class="text-xs font-bold text-uniform-500">متوسط الدقة العام</p>
+                    <p id="kpi-avg-accuracy" class="text-3xl font-extrabold text-gold-600 mt-1">0%</p>
+                    <p class="text-xs text-uniform-600 font-semibold mt-1">مؤشر جودة الحفظ</p>
+                </div>
+                <div class="bg-white rounded-2xl p-5 border border-uniform-200 shadow-sm">
+                    <p class="text-xs font-bold text-uniform-500">نسبة الإتقان (80% فأعلى)</p>
+                    <p id="kpi-mastery-rate" class="text-3xl font-extrabold text-uniform-800 mt-1">0%</p>
+                    <p class="text-xs text-emerald-700 font-semibold mt-1">محاولات متقنة</p>
+                </div>
+            </div>
 
-                    <div class="bg-amber-50 rounded-2xl p-5 border border-amber-200">
-                        <p class="text-xs font-bold text-amber-800">⭐ تقدم الطالبات</p>
-                        <p id="stat-avg-progress" class="text-3xl font-extrabold text-amber-900 mt-2">0%</p>
-                        <p class="text-xs text-amber-700 mt-1">متوسط أعلى نتائج التسميع</p>
-                    </div>
-
-                    <div class="bg-gradient-to-br from-emerald-800 to-uniform-800 text-white rounded-2xl p-5 shadow-md">
-                        <p class="text-xs font-bold text-gold-300">📈 مؤشر قياس الأثر</p>
-                        <p id="stat-impact" class="text-3xl font-extrabold text-white mt-2">0%</p>
-                        <p id="stat-impact-detail" class="text-xs text-amber-100 mt-1">مقارنة الأداء القبلي بالنتائج الأعلى</p>
-                    </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <div class="bg-white rounded-3xl p-6 border border-uniform-200 shadow-sm space-y-4">
+                    <h3 class="text-lg font-extrabold text-uniform-900 flex items-center gap-2">
+                        <span>🏫</span>
+                        <span>متوسط الأداء حسب الصف الدراسي</span>
+                    </h3>
+                    <div id="grade-performance-bars" class="space-y-4"></div>
                 </div>
 
-                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 pt-2">
-                    <div class="bg-uniform-50/70 rounded-2xl p-5 border border-uniform-200 space-y-4">
-                        <h3 class="font-extrabold text-uniform-800 text-base">🏫 توزيع الصفوف</h3>
-                        <div id="grade-distribution-bars" class="space-y-3"></div>
-                    </div>
+                <div class="bg-white rounded-3xl p-6 border border-uniform-200 shadow-sm space-y-4">
+                    <h3 class="text-lg font-extrabold text-uniform-900 flex items-center gap-2">
+                        <span>📖</span>
+                        <span>أداء المقاطع القرآنية (عدد المحاولات ومتوسط الدقة)</span>
+                    </h3>
+                    <div id="segment-performance-list" class="space-y-3 max-h-80 overflow-y-auto pr-1"></div>
+                </div>
+            </div>
 
-                    <div class="bg-uniform-50/70 rounded-2xl p-5 border border-uniform-200 space-y-3">
-                        <h3 class="font-extrabold text-uniform-800 text-base">🏅 سجل تقدم الطالبات وقياس الأثر</h3>
-                        <div class="overflow-x-auto max-h-64">
-                            <table class="w-full text-right text-xs sm:text-sm">
-                                <thead class="bg-uniform-200/70 text-uniform-900 font-bold">
-                                    <tr>
-                                        <th class="p-2.5 rounded-r-lg">اسم الطالبة</th>
-                                        <th class="p-2.5">الصف</th>
-                                        <th class="p-2.5">القبلي</th>
-                                        <th class="p-2.5">الأعلى</th>
-                                        <th class="p-2.5 rounded-l-lg">الأثر</th>
-                                    </tr>
-                                </thead>
-                                <tbody id="students-leaderboard-body" class="divide-y divide-uniform-200">
-                                    <tr>
-                                        <td colspan="5" class="p-4 text-center text-uniform-500">لا توجد محاولات مسجلة بعد</td>
-                                    </tr>
-                                </tbody>
-                            </table>
-                        </div>
-                    </div>
+            <div class="bg-white rounded-3xl p-6 border border-uniform-200 shadow-sm space-y-4">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-lg font-extrabold text-uniform-900 flex items-center gap-2">
+                        <span>🏅</span>
+                        <span>سجل الطالبات وإنجازات التسميع</span>
+                    </h3>
+                    <span class="text-xs text-uniform-500 font-semibold">مرتب حسب أعلى متوسط دقة</span>
+                </div>
+
+                <div class="overflow-x-auto">
+                    <table class="w-full text-right border-collapse">
+                        <thead>
+                            <tr class="bg-uniform-50 border-b-2 border-uniform-200 text-uniform-800 text-xs sm:text-sm">
+                                <th class="py-3 px-4 font-extrabold">اسم الطالبة</th>
+                                <th class="py-3 px-4 font-extrabold">الصف الدراسي</th>
+                                <th class="py-3 px-4 font-extrabold">عدد المحاولات</th>
+                                <th class="py-3 px-4 font-extrabold">متوسط الدقة</th>
+                                <th class="py-3 px-4 font-extrabold">أعلى درجة</th>
+                                <th class="py-3 px-4 font-extrabold">آخر نشاط</th>
+                            </tr>
+                        </thead>
+                        <tbody id="students-stats-tbody" class="divide-y divide-uniform-100 text-sm"></tbody>
+                    </table>
                 </div>
             </div>
         </section>
 
-        <!-- ==================== القسم 4: لوحة المعلمة (محمية برمز دخول) ==================== -->
+        <!-- ==================== القسم 4: لوحة المعلمة ==================== -->
         <section id="view-teacher" class="hidden space-y-6">
 
-            <div id="teacher-lock-screen" class="max-w-md mx-auto bg-white rounded-3xl p-6 sm:p-8 border-2 border-uniform-200 shadow-xl text-center space-y-5">
-                <div class="w-16 h-16 rounded-2xl bg-uniform-100 text-uniform-800 flex items-center justify-center text-3xl mx-auto border border-uniform-300">
+            <div id="teacher-lock-screen" class="max-w-lg mx-auto bg-white rounded-3xl p-7 sm:p-9 border-2 border-uniform-200 shadow-xl text-center space-y-5">
+                <div class="w-16 h-16 mx-auto rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center text-3xl shadow-inner">
                     🔐
                 </div>
                 <div>
-                    <h2 class="text-2xl font-extrabold text-uniform-900">بوابة المعلمة</h2>
-                    <p class="text-sm text-uniform-600 mt-1">هذا القسم مخصص للمعلمة فقط لإضافة المقاطع، وتنزيل الإحصائيات، وتصفير البيانات.</p>
+                    <h2 class="text-2xl font-extrabold text-uniform-900">دخول لوحة المعلمة</h2>
+                    <p class="text-sm text-uniform-600 mt-1">
+                        هذه اللوحة مخصصة للمعلمة لإدارة المقاطع وإعدادات المزامنة وتصدير التقارير.
+                    </p>
                 </div>
 
-                <form onsubmit="unlockTeacherPanel(event)" class="space-y-4">
+                <form id="teacher-pin-form" onsubmit="handleTeacherUnlock(event)" class="space-y-4">
                     <div>
-                        <label for="teacher-pin-input" class="block text-xs font-bold text-uniform-700 mb-1.5">أدخلي رمز الدخول (يدعم الأرقام العربية ١٢٣٤ والإنجليزية 1234):</label>
-                        <input type="password" id="teacher-pin-input" inputmode="numeric" required placeholder="••••"
-                               class="w-full text-center text-2xl tracking-widest px-4 py-3 rounded-xl border-2 border-uniform-200 focus:border-emerald-700 focus:outline-none">
-                        <p class="text-xs text-uniform-500 mt-1.5">الرمز الافتراضي للدخول: <strong class="text-uniform-800">1234</strong> (أو <strong class="text-uniform-800">١٢٣٤</strong>)</p>
+                        <label for="teacher-pin-input" class="block text-sm font-bold text-uniform-800 mb-2">رمز الدخول الخاص بالمعلمة:</label>
+                        <input type="password" id="teacher-pin-input" required placeholder="أدخلي رمز الدخول"
+                               class="w-full px-4 py-3 rounded-xl border-2 border-uniform-200 bg-uniform-50 focus:border-emerald-700 focus:bg-white focus:outline-none text-center text-lg font-extrabold tracking-widest">
                     </div>
-                    <button type="submit" class="w-full py-3 rounded-xl bg-uniform-800 hover:bg-uniform-900 text-white font-extrabold transition shadow">
-                        دخول لوحة المعلمة
+                    <button type="submit" class="w-full py-3.5 px-6 rounded-xl bg-uniform-800 hover:bg-uniform-900 text-white font-extrabold text-base shadow-lg transition">
+                        🔓 فتح لوحة المعلمة
                     </button>
                 </form>
             </div>
 
-            <div id="teacher-dashboard" class="hidden space-y-6">
-                <div class="bg-white rounded-3xl p-6 border border-uniform-200 shadow-lg flex flex-wrap items-center justify-between gap-4">
+            <div id="teacher-dashboard-content" class="hidden space-y-6">
+                <div class="bg-gradient-to-l from-uniform-900 to-uniform-800 text-white rounded-3xl p-6 shadow-lg flex flex-wrap items-center justify-between gap-4">
                     <div>
-                        <h2 class="text-2xl font-extrabold text-uniform-900">👩‍🏫 لوحة تحكم المعلمة</h2>
-                        <p class="text-sm text-uniform-600">إضافة مقاطع جديدة، تنزيل الإحصائيات وقياس الأثر، وتصفير البيانات.</p>
+                        <span class="px-3 py-1 rounded-full bg-gold-500/20 border border-gold-400 text-gold-300 text-xs font-bold">إدارة المنصة</span>
+                        <h2 class="text-2xl font-extrabold mt-1">لوحة المعلمة — رفيقة الحفظ</h2>
+                        <p class="text-xs sm:text-sm text-amber-100 mt-0.5">إضافة مقاطع قرآنية جديدة، مراقبة المزامنة السحابية، وتصدير بيانات التسميع.</p>
                     </div>
-                    <button type="button" onclick="lockTeacherPanel()" class="px-4 py-2 rounded-xl bg-uniform-100 hover:bg-uniform-200 text-uniform-800 text-sm font-bold transition">
+                    <button type="button" onclick="lockTeacherPanel()" class="px-4 py-2.5 rounded-xl bg-white/15 hover:bg-white/25 border border-white/25 text-white text-sm font-bold transition">
                         🔒 قفل اللوحة
                     </button>
                 </div>
 
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
-                    <!-- 1. إضافة مقطع قرآني جديد -->
-                    <div class="lg:col-span-7 bg-white rounded-3xl p-6 border border-uniform-200 shadow-md space-y-4">
-                        <h3 class="text-lg font-extrabold text-uniform-900 flex items-center gap-2 border-b border-uniform-100 pb-3">
+                    <div class="lg:col-span-6 bg-white rounded-3xl p-6 border border-uniform-200 shadow-sm space-y-4">
+                        <h3 class="text-lg font-extrabold text-uniform-900 flex items-center gap-2">
                             <span>➕</span>
-                            <span>إضافة مقطع قرآني جديد لأي صف</span>
+                            <span>إضافة مقطع قرآني جديد</span>
                         </h3>
 
-                        <form onsubmit="handleAddCustomSegment(event)" class="space-y-4">
+                        <form id="add-segment-form" onsubmit="handleAddSegment(event)" class="space-y-4">
                             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                                 <div>
-                                    <label for="new-seg-grade" class="block text-xs font-bold text-uniform-700 mb-1">الصف الدراسي:</label>
+                                    <label for="new-seg-grade" class="block text-xs font-bold text-uniform-800 mb-1">الصف الدراسي:</label>
                                     <select id="new-seg-grade" required class="w-full px-3.5 py-2.5 rounded-xl border border-uniform-300 bg-uniform-50 text-sm font-bold">
                                         <option value="سادس ابتدائي">سادس ابتدائي</option>
                                         <option value="أول إعدادي">أول إعدادي</option>
@@ -700,781 +677,736 @@
                                     </select>
                                 </div>
                                 <div>
-                                    <label for="new-seg-surah" class="block text-xs font-bold text-uniform-700 mb-1">اسم السورة:</label>
-                                    <select id="new-seg-surah" onchange="updateMaxAyahHint()" required class="w-full px-3.5 py-2.5 rounded-xl border border-uniform-300 bg-uniform-50 text-sm font-bold"></select>
+                                    <label for="new-seg-term" class="block text-xs font-bold text-uniform-800 mb-1">الفصل الدراسي:</label>
+                                    <select id="new-seg-term" required class="w-full px-3.5 py-2.5 rounded-xl border border-uniform-300 bg-uniform-50 text-sm font-bold">
+                                        <option value="1">الفصل الأول</option>
+                                        <option value="2" selected>الفصل الثاني</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="new-seg-surah-num" class="block text-xs font-bold text-uniform-800 mb-1">رقم السورة (1 - 114):</label>
+                                    <input type="number" id="new-seg-surah-num" min="1" max="114" required placeholder="مثال: 61"
+                                           class="w-full px-3.5 py-2.5 rounded-xl border border-uniform-300 bg-uniform-50 text-sm font-bold">
+                                </div>
+                                <div>
+                                    <label for="new-seg-surah-name" class="block text-xs font-bold text-uniform-800 mb-1">اسم السورة:</label>
+                                    <input type="text" id="new-seg-surah-name" required placeholder="مثال: سورة الصف"
+                                           class="w-full px-3.5 py-2.5 rounded-xl border border-uniform-300 bg-uniform-50 text-sm font-bold">
                                 </div>
                             </div>
 
                             <div class="grid grid-cols-2 gap-4">
                                 <div>
-                                    <label for="new-seg-from" class="block text-xs font-bold text-uniform-700 mb-1">من الآية رقم:</label>
-                                    <input type="number" id="new-seg-from" min="1" value="1" required class="w-full px-3.5 py-2.5 rounded-xl border border-uniform-300 text-sm font-bold">
+                                    <label for="new-seg-from" class="block text-xs font-bold text-uniform-800 mb-1">من آية رقم:</label>
+                                    <input type="number" id="new-seg-from" min="1" required placeholder="10"
+                                           class="w-full px-3.5 py-2.5 rounded-xl border border-uniform-300 bg-uniform-50 text-sm font-bold">
                                 </div>
                                 <div>
-                                    <label for="new-seg-to" class="block text-xs font-bold text-uniform-700 mb-1">إلى الآية رقم:</label>
-                                    <input type="number" id="new-seg-to" min="1" value="5" required class="w-full px-3.5 py-2.5 rounded-xl border border-uniform-300 text-sm font-bold">
+                                    <label for="new-seg-to" class="block text-xs font-bold text-uniform-800 mb-1">إلى آية رقم:</label>
+                                    <input type="number" id="new-seg-to" min="1" required placeholder="13"
+                                           class="w-full px-3.5 py-2.5 rounded-xl border border-uniform-300 bg-uniform-50 text-sm font-bold">
                                 </div>
                             </div>
-                            <p id="surah-ayah-count-hint" class="text-xs text-emerald-700 font-bold"></p>
 
-                            <button type="submit" class="w-full py-3 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-extrabold text-sm shadow transition">
-                                💾 حفظ وإضافة المقطع فوراً
+                            <button type="submit" class="w-full py-3 px-5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-extrabold text-sm shadow transition">
+                                ✅ حفظ وإضافة المقطع إلى القائمة
                             </button>
                         </form>
-
-                        <div class="pt-3 border-t border-uniform-100">
-                            <h4 class="text-sm font-bold text-uniform-800 mb-2">المقاطع المضافة من قبل المعلمة:</h4>
-                            <div id="custom-segments-list" class="space-y-2 max-h-48 overflow-y-auto">
-                                <p class="text-xs text-uniform-500">لا توجد مقاطع مضافة يدوياً حتى الآن.</p>
-                            </div>
-                        </div>
                     </div>
 
-                    <!-- 2. تنزيل الإحصائيات، تغيير الرمز، وتصفير البيانات -->
-                    <div class="lg:col-span-5 space-y-6">
-                        <div class="bg-white rounded-3xl p-6 border border-uniform-200 shadow-md space-y-3">
+                    <div class="lg:col-span-6 bg-white rounded-3xl p-6 border border-uniform-200 shadow-sm space-y-5">
+                        <div>
                             <h3 class="text-lg font-extrabold text-uniform-900 flex items-center gap-2">
-                                <span>📥</span>
-                                <span>تنزيل الإحصائيات وقياس الأثر</span>
+                                <span>☁️</span>
+                                <span>المزامنة السحابية والنسخ الاحتياطي</span>
                             </h3>
-                            <p class="text-xs text-uniform-600 leading-relaxed">
-                                تنزيل ملف تقرير (CSV متوافق مع Excel بترميز UTF-8 BOM) يتضمن الزيارات، الطالبات، توزيع الصفوف، التقدم، ومؤشر قياس الأثر.
+                            <p class="text-xs text-uniform-600 mt-1">
+                                رابط قاعدة البيانات السحابية مفعّل مسبقاً لتجميع نتائج الطالبات وظهورها للجميع عبر الأجهزة.
                             </p>
-                            <button type="button" onclick="exportStatsCSV()" class="w-full py-3 rounded-xl bg-uniform-800 hover:bg-uniform-900 text-white font-extrabold text-sm shadow transition flex items-center justify-center gap-2">
-                                <span>📊</span>
-                                <span>تنزيل ملف الإحصائيات وقياس الأثر (CSV)</span>
-                            </button>
                         </div>
 
-                        <div class="bg-white rounded-3xl p-6 border border-uniform-200 shadow-md space-y-3">
-                            <h3 class="text-base font-extrabold text-uniform-900">🔑 تغيير رمز دخول المعلمة</h3>
+                        <div class="space-y-3 bg-uniform-50 p-4 rounded-2xl border border-uniform-200">
+                            <label for="cloud-sync-url-input" class="block text-xs font-bold text-uniform-800">
+                                رابط Firebase Realtime Database:
+                            </label>
                             <div class="flex gap-2">
-                                <input type="text" id="new-teacher-pin" placeholder="الرمز الجديد (مثال: 5678 أو ٥٦٧٨)" maxlength="8" class="flex-1 px-3.5 py-2 rounded-xl border border-uniform-300 text-sm font-bold">
-                                <button type="button" onclick="changeTeacherPin()" class="px-4 py-2 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold transition">
-                                    تحديث الرمز
+                                <input type="url" id="cloud-sync-url-input" placeholder="https://rafiqat-alhifz-default-rtdb.firebaseio.com"
+                                       class="flex-1 px-3.5 py-2 rounded-xl border border-uniform-300 bg-white text-xs sm:text-sm font-semibold">
+                                <button type="button" onclick="saveCloudSyncUrl()" class="px-4 py-2 rounded-xl bg-uniform-800 hover:bg-uniform-900 text-white text-xs sm:text-sm font-bold transition">
+                                    حفظ الرابط
                                 </button>
                             </div>
                         </div>
 
-                        <div class="bg-red-50 rounded-3xl p-6 border border-red-200 space-y-3">
-                            <h3 class="text-base font-extrabold text-red-900">⚠️ تصفير / مسح البيانات</h3>
-                            <p class="text-xs text-red-700">تصفير جميع العدادات وسجلات الطالبات والمقاطع المضافة وإعادتها إلى الصفر الفعلي.</p>
-                            <button type="button" onclick="openResetConfirmModal()" class="w-full py-2.5 rounded-xl bg-red-600 hover:bg-red-700 text-white font-extrabold text-xs sm:text-sm transition">
-                                🗑️ تصفير / مسح البيانات
-                            </button>
+                        <div class="space-y-2.5 pt-2 border-t border-uniform-100">
+                            <h4 class="text-sm font-extrabold text-uniform-800">تصدير البيانات وإدارة السجلات:</h4>
+                            <div class="flex flex-wrap gap-2.5">
+                                <button type="button" onclick="exportStatsToCSV()" class="px-4 py-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs sm:text-sm font-bold shadow-sm transition">
+                                    📥 تصدير تقرير الطالبات (CSV)
+                                </button>
+                                <button type="button" onclick="syncFromCloud(true)" class="px-4 py-2.5 rounded-xl bg-uniform-100 hover:bg-uniform-200 text-uniform-800 text-xs sm:text-sm font-bold transition">
+                                    🔄 مزامنة فورية الآن
+                                </button>
+                                <button type="button" onclick="resetAllAppData()" class="px-4 py-2.5 rounded-xl bg-red-50 hover:bg-red-100 border border-red-200 text-red-700 text-xs sm:text-sm font-bold transition">
+                                    🗑️ تصفير سجلات التسميع
+                                </button>
+                            </div>
                         </div>
                     </div>
+                </div>
+
+                <div class="bg-white rounded-3xl p-6 border border-uniform-200 shadow-sm space-y-4">
+                    <h3 class="text-lg font-extrabold text-uniform-900">📋 قائمة المقاطع المقررة والمضافة</h3>
+                    <div id="teacher-segments-list" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3"></div>
                 </div>
             </div>
         </section>
 
     </main>
 
-    <!-- نافذة تأكيد تصفير البيانات -->
-    <div id="reset-modal" class="hidden fixed inset-0 z-50 bg-black/50 backdrop-blur-sm flex items-center justify-center p-4">
-        <div class="bg-white rounded-3xl max-w-md w-full p-6 border-2 border-red-200 shadow-2xl space-y-4 text-center">
-            <div class="w-14 h-14 rounded-full bg-red-100 text-red-600 flex items-center justify-center text-2xl mx-auto">⚠️</div>
-            <h3 class="text-xl font-extrabold text-uniform-900">تأكيد تصفير البيانات</h3>
-            <p class="text-sm text-uniform-600">هل أنتِ متأكدة من مسح جميع البيانات وإعادة العدادات إلى الصفر الفعلي؟ لا يمكن التراجع عن هذه الخطوة.</p>
-            <div class="flex gap-3 pt-2">
-                <button type="button" onclick="confirmResetAllData()" class="flex-1 py-2.5 rounded-xl bg-red-600 hover:bg-red-700 text-white font-extrabold text-sm transition">
-                    نعم، صفّري البيانات
-                </button>
-                <button type="button" onclick="closeResetConfirmModal()" class="flex-1 py-2.5 rounded-xl bg-uniform-100 hover:bg-uniform-200 text-uniform-800 font-bold text-sm transition">
-                    إلغاء
-                </button>
-            </div>
-        </div>
-    </div>
-
-    <!-- ==================== 2. الشريط السفلي الثابت ==================== -->
-    <footer class="fixed bottom-0 inset-x-0 z-30 bg-uniform-900/95 backdrop-blur text-amber-50 border-t-2 border-gold-500 shadow-2xl">
-        <div class="max-w-7xl mx-auto px-3 sm:px-6 py-2.5 flex flex-wrap items-center justify-center sm:justify-between gap-x-6 gap-y-1 text-xs sm:text-sm">
-            <div class="flex items-center gap-1.5">
-                <span class="text-gold-400">✦</span>
-                <span class="text-amber-200">إعداد المعلمة الأولى:</span>
-                <strong class="text-white font-bold">أ. مريم إبراهيم بوعلاي</strong>
-            </div>
-            <div class="flex items-center gap-1.5">
-                <span class="text-gold-400">✦</span>
-                <span class="text-amber-200">الداعم الإداري:</span>
-                <strong class="text-white font-bold">أ. رحاب محمد عبدالرحمن</strong>
-            </div>
-            <div class="flex items-center gap-1.5">
-                <span class="text-gold-400">✦</span>
-                <span class="text-amber-200">مديرة المدرسة:</span>
-                <strong class="text-white font-bold">أ. أميرة حسين المريسي</strong>
-            </div>
-        </div>
+    <!-- ==================== الشريط السفلي الثابت ==================== -->
+    <footer class="fixed bottom-0 inset-x-0 z-30 bg-uniform-900/95 backdrop-blur text-amber-100 border-t border-gold-400/40 py-2.5 px-4 text-center text-xs sm:text-sm font-semibold shadow-inner">
+        <span>رفيقة الحفظ — مدرسة مدينة عيسى الابتدائية الإعدادية للبنات</span>
+        <span class="mx-2 text-gold-400">•</span>
+        <span class="text-gold-300">منصة تعليمية لدعم حفظ وتلاوة القرآن الكريم</span>
     </footer>
 
-    <!-- عنصر الصوت المخفي لتلاوة الآيات -->
-    <audio id="quran-audio-player" preload="auto"></audio>
-
-    <!-- ==================== المنطق البرمجي المتكامل ==================== -->
+    <!-- ==================== البرمجة التفاعلية الكاملة ==================== -->
     <script>
-        // =========================================================================
-        // 1. الثوابت وبنية البيانات الأساسية (مقاطع الفصل الدراسي الأول + السور 114)
-        // =========================================================================
-        const STORAGE_KEYS = {
-            STATE_BUNDLE: 'rafiqat_alhifz_v4_state',
-            LAST_STUDENT: 'rafiqat_alhifz_v4_last_student',
-            CURRENT_STUDENT: 'rafiqat_hifz_last_student_v1',
-            STUDENTS_DB: 'rafiqat_students_db_v1',
-            VISITS_COUNT: 'rafiqat_visits_count_v1',
-            CUSTOM_SEGMENTS: 'rafiqat_custom_segments_v1',
-            TEACHER_PIN: 'rafiqat_teacher_pin_v1'
-        };
+        const DEFAULT_CLOUD_DB_URL = 'https://rafiqat-alhifz-default-rtdb.firebaseio.com';
+        const TEACHER_DEFAULT_PIN = '1234';
 
-        const WINDOW_NAME_PREFIX = 'RAFIQAT_ALHIFZ_V4_PAYLOAD::';
-        const COOKIE_NAME = 'rafiqat_alhifz_v4_data';
+        const STORAGE_KEYS = {
+            STUDENT: 'rafiqat_alhifz_student_v1',
+            SEGMENTS: 'rafiqat_alhifz_segments_v1',
+            ATTEMPTS: 'rafiqat_alhifz_attempts_v1',
+            CLOUD_URL: 'rafiqat_alhifz_cloud_url_v1',
+            TEACHER_PIN: 'rafiqat_alhifz_teacher_pin_v1'
+        };
 
         const DEFAULT_SEGMENTS = [
-            // سادس ابتدائي
-            { id: 'def-6-1', surahNumber: 69, surahName: 'الحاقة', fromAyah: 1, toAyah: 10, grade: 'سادس ابتدائي', isCustom: false },
-            { id: 'def-6-2', surahNumber: 68, surahName: 'القلم', fromAyah: 1, toAyah: 9, grade: 'سادس ابتدائي', isCustom: false },
+            // مقاطع الفصل الدراسي الأول
+            { id: 'seg-t1-6-1', grade: 'سادس ابتدائي', term: 1, surahNumber: 69, surahName: 'سورة الحاقة', fromAyah: 1, toAyah: 10, isCustom: false },
+            { id: 'seg-t1-6-2', grade: 'سادس ابتدائي', term: 1, surahNumber: 78, surahName: 'سورة النبأ', fromAyah: 1, toAyah: 16, isCustom: false },
+            { id: 'seg-t1-7-1', grade: 'أول إعدادي', term: 1, surahNumber: 55, surahName: 'سورة الرحمن', fromAyah: 1, toAyah: 16, isCustom: false },
+            { id: 'seg-t1-7-2', grade: 'أول إعدادي', term: 1, surahNumber: 67, surahName: 'سورة الملك', fromAyah: 1, toAyah: 11, isCustom: false },
+            { id: 'seg-t1-8-1', grade: 'ثاني إعدادي', term: 1, surahNumber: 36, surahName: 'سورة يس', fromAyah: 1, toAyah: 12, isCustom: false },
+            { id: 'seg-t1-8-2', grade: 'ثاني إعدادي', term: 1, surahNumber: 48, surahName: 'سورة الفتح', fromAyah: 1, toAyah: 6, isCustom: false },
+            { id: 'seg-t1-9-1', grade: 'ثالث إعدادي', term: 1, surahNumber: 50, surahName: 'سورة ق', fromAyah: 16, toAyah: 28, isCustom: false },
+            { id: 'seg-t1-9-2', grade: 'ثالث إعدادي', term: 1, surahNumber: 56, surahName: 'سورة الواقعة', fromAyah: 75, toAyah: 96, isCustom: false },
 
-            // أول إعدادي
-            { id: 'def-1i-1', surahNumber: 30, surahName: 'الروم', fromAyah: 30, toAyah: 34, grade: 'أول إعدادي', isCustom: false },
-            { id: 'def-1i-2', surahNumber: 48, surahName: 'الفتح', fromAyah: 18, toAyah: 21, grade: 'أول إعدادي', isCustom: false },
-            { id: 'def-1i-3', surahNumber: 33, surahName: 'الأحزاب', fromAyah: 32, toAyah: 34, grade: 'أول إعدادي', isCustom: false },
-            { id: 'def-1i-4', surahNumber: 68, surahName: 'القلم', fromAyah: 1, toAyah: 7, grade: 'أول إعدادي', isCustom: false },
-
-            // ثاني إعدادي
-            { id: 'def-2i-1', surahNumber: 48, surahName: 'الفتح', fromAyah: 1, toAyah: 7, grade: 'ثاني إعدادي', isCustom: false },
-            { id: 'def-2i-2', surahNumber: 2, surahName: 'البقرة', fromAyah: 163, toAyah: 164, grade: 'ثاني إعدادي', isCustom: false },
-            { id: 'def-2i-3', surahNumber: 31, surahName: 'لقمان', fromAyah: 33, toAyah: 34, grade: 'ثاني إعدادي', isCustom: false },
-            { id: 'def-2i-4', surahNumber: 43, surahName: 'الزخرف', fromAyah: 67, toAyah: 73, grade: 'ثاني إعدادي', isCustom: false },
-
-            // ثالث إعدادي
-            { id: 'def-3i-1', surahNumber: 9, surahName: 'التوبة', fromAyah: 38, toAyah: 41, grade: 'ثالث إعدادي', isCustom: false },
-            { id: 'def-3i-2', surahNumber: 33, surahName: 'الأحزاب', fromAyah: 56, toAyah: 59, grade: 'ثالث إعدادي', isCustom: false },
-            { id: 'def-3i-3', surahNumber: 22, surahName: 'الحج', fromAyah: 1, toAyah: 7, grade: 'ثالث إعدادي', isCustom: false },
-            { id: 'def-3i-4', surahNumber: 66, surahName: 'التحريم', fromAyah: 6, toAyah: 8, grade: 'ثالث إعدادي', isCustom: false }
-        ];
-
-        const QURAN_SURAHS = [
-            {n:1,name:"الفاتحة",a:7},{n:2,name:"البقرة",a:286},{n:3,name:"آل عمران",a:200},{n:4,name:"النساء",a:176},{n:5,name:"المائدة",a:120},
-            {n:6,name:"الأنعام",a:165},{n:7,name:"الأعراف",a:206},{n:8,name:"الأنفال",a:75},{n:9,name:"التوبة",a:129},{n:10,name:"يونس",a:109},
-            {n:11,name:"هود",a:123},{n:12,name:"يوسف",a:111},{n:13,name:"الرعد",a:43},{n:14,name:"إبراهيم",a:52},{n:15,name:"الحجر",a:99},
-            {n:16,name:"النحل",a:128},{n:17,name:"الإسراء",a:111},{n:18,name:"الكهف",a:110},{n:19,name:"مريم",a:98},{n:20,name:"طه",a:135},
-            {n:21,name:"الأنبياء",a:112},{n:22,name:"الحج",a:78},{n:23,name:"المؤمنون",a:118},{n:24,name:"النور",a:64},{n:25,name:"الفرقان",a:77},
-            {n:26,name:"الشعراء",a:227},{n:27,name:"النمل",a:93},{n:28,name:"القصص",a:88},{n:29,name:"العنكبوت",a:69},{n:30,name:"الروم",a:60},
-            {n:31,name:"لقمان",a:34},{n:32,name:"السجدة",a:30},{n:33,name:"الأحزاب",a:73},{n:34,name:"سبأ",a:54},{n:35,name:"فاطر",a:45},
-            {n:36,name:"يس",a:83},{n:37,name:"الصافات",a:182},{n:38,name:"ص",a:88},{n:39,name:"الزمر",a:75},{n:40,name:"غافر",a:85},
-            {n:41,name:"فصلت",a:54},{n:42,name:"الشورى",a:53},{n:43,name:"الزخرف",a:89},{n:44,name:"الدخان",a:59},{n:45,name:"الجاثية",a:37},
-            {n:46,name:"الأحقاف",a:35},{n:47,name:"محمد",a:38},{n:48,name:"الفتح",a:29},{n:49,name:"الحجرات",a:18},{n:50,name:"ق",a:45},
-            {n:51,name:"الذاريات",a:60},{n:52,name:"الطور",a:49},{n:53,name:"النجم",a:62},{n:54,name:"القمر",a:55},{n:55,name:"الرحمن",a:78},
-            {n:56,name:"الواقعة",a:96},{n:57,name:"الحديد",a:29},{n:58,name:"المجادلة",a:22},{n:59,name:"الحشر",a:24},{n:60,name:"الممتحنة",a:13},
-            {n:61,name:"الصف",a:14},{n:62,name:"الجمعة",a:11},{n:63,name:"المنافقون",a:11},{n:64,name:"التغابن",a:18},{n:65,name:"الطلاق",a:12},
-            {n:66,name:"التحريم",a:12},{n:67,name:"الملك",a:30},{n:68,name:"القلم",a:52},{n:69,name:"الحاقة",a:52},{n:70,name:"المعارج",a:44},
-            {n:71,name:"نوح",a:28},{n:72,name:"الجن",a:28},{n:73,name:"المزمل",a:20},{n:74,name:"المدثر",a:56},{n:75,name:"القيامة",a:40},
-            {n:76,name:"الإنسان",a:31},{n:77,name:"المرسلات",a:50},{n:78,name:"النبأ",a:40},{n:79,name:"النازعات",a:46},{n:80,name:"عبس",a:42},
-            {n:81,name:"التكوير",a:29},{n:82,name:"الانفطار",a:19},{n:83,name:"المطففين",a:36},{n:84,name:"الانشقاق",a:25},{n:85,name:"البروج",a:22},
-            {n:86,name:"الطارق",a:17},{n:87,name:"الأعلى",a:19},{n:88,name:"الغاشية",a:26},{n:89,name:"الفجر",a:30},{n:90,name:"البلد",a:20},
-            {n:91,name:"الشمس",a:15},{n:92,name:"الليل",a:21},{n:93,name:"الضحى",a:11},{n:94,name:"الشرح",a:8},{n:95,name:"التين",a:8},
-            {n:96,name:"العلق",a:19},{n:97,name:"القدر",a:5},{n:98,name:"البينة",a:8},{n:99,name:"الزلزلة",a:8},{n:100,name:"العاديات",a:11},
-            {n:101,name:"القارعة",a:11},{n:102,name:"التكاثر",a:8},{n:103,name:"العصر",a:3},{n:104,name:"الهمزة",a:9},{n:105,name:"الفيل",a:5},
-            {n:106,name:"قريش",a:4},{n:107,name:"الماعون",a:7},{n:108,name:"الكوثر",a:3},{n:109,name:"الكافرون",a:6},{n:110,name:"النصر",a:3},
-            {n:111,name:"المسد",a:5},{n:112,name:"الإخلاص",a:4},{n:113,name:"الفلق",a:5},{n:114,name:"الناس",a:6}
-        ];
+            // مقاطع الفصل الدراسي الثاني
+            { id: 'seg-t2-6-1', grade: 'سادس ابتدائي', term: 2, surahNumber: 2, surahName: 'سورة البقرة', fromAyah: 197, toAyah: 197, isCustom: false },
+            { id: 'seg-t2-6-2', grade: 'سادس ابتدائي', term: 2, surahNumber: 61, surahName: 'سورة الصف', fromAyah: 10, toAyah: 13, isCustom: false },
+            { id: 'seg-t2-6-3', grade: 'سادس ابتدائي', term: 2, surahNumber: 25, surahName: 'سورة الفرقان', fromAyah: 63, toAyah: 67, isCustom: false },
+            { id: 'seg-t2-7-1', grade: 'أول إعدادي', term: 2, surahNumber: 31, surahName: 'سورة لقمان', fromAyah: 17, toAyah: 19, isCustom: false },
+            { id: 'seg-t2-7-2', grade: 'أول إعدادي', term: 2, surahNumber: 25, surahName: 'سورة الفرقان', fromAyah: 27, toAyah: 31, isCustom: false },
+            { id: 'seg-t2-8-1', grade: 'ثاني إعدادي', term: 2, surahNumber: 2, surahName: 'سورة البقرة', fromAyah: 183, toAyah: 185, isCustom: false },
+            { id: 'seg-t2-8-2', grade: 'ثاني إعدادي', term: 2, surahNumber: 48, surahName: 'سورة الفتح', fromAyah: 29, toAyah: 29, isCustom: false },
+            { id: 'seg-t2-9-1', grade: 'ثالث إعدادي', term: 2, surahNumber: 53, surahName: 'سورة النجم', fromAyah: 26, toAyah: false },
+            { id: 'seg-t2-9-2', grade: 'ثالث إعدادي', term: 2, surahNumber: 39, surahName: 'سورة الزمر', fromAyah: 71, toAyah: 75, isCustom: false },
+            { id: 'seg-t2-9-3', grade: 'ثالث إعدادي', term: 2, surahNumber: 22, surahName: 'سورة الحج', fromAyah: 26, toAyah: 30, isCustom: false }
+        ].map(item => ({
+            ...item,
+            toAyah: item.id === 'seg-t2-9-1' ? 32 : item.toAyah
+        }));
 
         const appState = {
-            currentStudent: null,
+            currentView: 'home',
+            student: null,
+            segments: [],
+            attempts: [],
+            cloudUrl: DEFAULT_CLOUD_DB_URL,
+            teacherUnlocked: false,
             selectedSegment: null,
-            loadedAyahs: [],
+            verses: [],
+            memorizationMode: 'show',
+            revealedWords: new Set(),
+            revealedVerses: new Set(),
+            audioPlayer: new Audio(),
             currentAyahIndex: 0,
             currentRepeatCount: 0,
-            isPlaying: false,
-            memorizationMode: 'show',
-            revealedAyahs: new Set(),
-            revealedWords: new Set(),
-            hiddenWordIndices: new Set(),
-            isRecording: false,
+            isPlayingAudio: false,
             recognition: null,
-            accumulatedTranscript: '',
-            interimTranscript: '',
-            isTeacherUnlocked: false
+            isRecognizing: false,
+            finalTranscriptBuffer: '',
+            lastEvaluation: null
         };
 
-        // =========================================================================
-        // 2. دالة توحيد الاسم العربي وطبقات التخزين المتعددة المستويات
-        // =========================================================================
-        function normalizeArabicName(name) {
-            if (!name) return '';
-            return name
-                .toString()
-                .replace(/[\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g, '')
-                .replace(/[أإآ]/g, 'ا')
-                .replace(/ة/g, 'ه')
-                .replace(/ى/g, 'ي')
-                .replace(/\s+/g, ' ')
-                .trim();
-        }
-
-        function writePersistentEntry(key, valueStr) {
-            try { localStorage.setItem(key, valueStr); } catch (_) {}
-            try { sessionStorage.setItem(key, valueStr); } catch (_) {}
-            syncStateBundleToSecondaryLayers();
-        }
-
-        function removePersistentEntry(key) {
-            try { localStorage.removeItem(key); } catch (_) {}
-            try { sessionStorage.removeItem(key); } catch (_) {}
-            syncStateBundleToSecondaryLayers();
-        }
-
-        function readPersistentEntry(key) {
-            try {
-                const lsVal = localStorage.getItem(key);
-                if (lsVal !== null && lsVal !== undefined && lsVal !== '') return lsVal;
-            } catch (_) {}
-
-            try {
-                const ssVal = sessionStorage.getItem(key);
-                if (ssVal !== null && ssVal !== undefined && ssVal !== '') return ssVal;
-            } catch (_) {}
-
-            const bundle = readBundleFromWindowName() || readBundleFromCookie();
-            if (bundle && Object.prototype.hasOwnProperty.call(bundle, key) && bundle[key] !== undefined && bundle[key] !== null) {
-                return typeof bundle[key] === 'string' ? bundle[key] : JSON.stringify(bundle[key]);
-            }
-            return null;
-        }
-
-        function readBundleFromWindowName() {
-            try {
-                const wn = window.name || '';
-                const idx = wn.indexOf(WINDOW_NAME_PREFIX);
-                if (idx === -1) return null;
-                return JSON.parse(wn.slice(idx + WINDOW_NAME_PREFIX.length));
-            } catch (_) {
-                return null;
-            }
-        }
-
-        function writeBundleToWindowName(bundleObj) {
-            try {
-                const encodedPayload = WINDOW_NAME_PREFIX + JSON.stringify(bundleObj);
-                const currentName = window.name || '';
-                const idx = currentName.indexOf(WINDOW_NAME_PREFIX);
-                if (idx !== -1) {
-                    window.name = currentName.slice(0, idx) + encodedPayload;
-                } else {
-                    window.name = currentName ? `${currentName}\n${encodedPayload}` : encodedPayload;
-                }
-            } catch (_) {}
-        }
-
-        function readBundleFromCookie() {
-            try {
-                const cookies = document.cookie ? document.cookie.split(';') : [];
-                for (const item of cookies) {
-                    const trimmed = item.trim();
-                    if (trimmed.startsWith(COOKIE_NAME + '=')) {
-                        return JSON.parse(decodeURIComponent(trimmed.slice(COOKIE_NAME.length + 1)));
-                    }
-                }
-            } catch (_) {}
-            return null;
-        }
-
-        function writeBundleToCookie(bundleObj) {
-            try {
-                const jsonStr = JSON.stringify(bundleObj);
-                if (jsonStr.length > 3500) return;
-                const maxAge = 365 * 24 * 60 * 60;
-                document.cookie = `${COOKIE_NAME}=${encodeURIComponent(jsonStr)}; max-age=${maxAge}; path=/; SameSite=Lax`;
-            } catch (_) {}
-        }
-
-        function buildCurrentBundle() {
-            const safeGet = (k) => {
-                try {
-                    const v1 = localStorage.getItem(k);
-                    if (v1 !== null) return v1;
-                } catch (_) {}
-                try {
-                    const v2 = sessionStorage.getItem(k);
-                    if (v2 !== null) return v2;
-                } catch (_) {}
-                return null;
-            };
-            return {
-                [STORAGE_KEYS.LAST_STUDENT]: safeGet(STORAGE_KEYS.LAST_STUDENT),
-                [STORAGE_KEYS.CURRENT_STUDENT]: safeGet(STORAGE_KEYS.CURRENT_STUDENT),
-                [STORAGE_KEYS.STUDENTS_DB]: safeGet(STORAGE_KEYS.STUDENTS_DB),
-                [STORAGE_KEYS.VISITS_COUNT]: safeGet(STORAGE_KEYS.VISITS_COUNT),
-                [STORAGE_KEYS.CUSTOM_SEGMENTS]: safeGet(STORAGE_KEYS.CUSTOM_SEGMENTS),
-                [STORAGE_KEYS.TEACHER_PIN]: safeGet(STORAGE_KEYS.TEACHER_PIN)
-            };
-        }
-
-        function syncStateBundleToSecondaryLayers() {
-            const bundle = buildCurrentBundle();
-            writeBundleToWindowName(bundle);
-            writeBundleToCookie(bundle);
-            try { localStorage.setItem(STORAGE_KEYS.STATE_BUNDLE, JSON.stringify(bundle)); } catch (_) {}
-            try { sessionStorage.setItem(STORAGE_KEYS.STATE_BUNDLE, JSON.stringify(bundle)); } catch (_) {}
-        }
-
-        function hydrateAllStorageLayersOnBoot() {
-            const fallbackBundle = readBundleFromWindowName() || readBundleFromCookie() || (() => {
-                try {
-                    const raw = localStorage.getItem(STORAGE_KEYS.STATE_BUNDLE) || sessionStorage.getItem(STORAGE_KEYS.STATE_BUNDLE);
-                    return raw ? JSON.parse(raw) : null;
-                } catch (_) {
-                    return null;
-                }
-            })();
-
-            const keys = Object.values(STORAGE_KEYS).filter(k => k !== STORAGE_KEYS.STATE_BUNDLE);
-            keys.forEach(k => {
-                let lsVal = null;
-                let ssVal = null;
-                try { lsVal = localStorage.getItem(k); } catch (_) {}
-                try { ssVal = sessionStorage.getItem(k); } catch (_) {}
-                const fbVal = fallbackBundle && fallbackBundle[k] !== undefined && fallbackBundle[k] !== null
-                    ? (typeof fallbackBundle[k] === 'string' ? fallbackBundle[k] : JSON.stringify(fallbackBundle[k]))
-                    : null;
-
-                const chosen = lsVal || ssVal || fbVal;
-                if (chosen !== null && chosen !== undefined && chosen !== '') {
-                    try { localStorage.setItem(k, chosen); } catch (_) {}
-                    try { sessionStorage.setItem(k, chosen); } catch (_) {}
-                }
-            });
-            syncStateBundleToSecondaryLayers();
-        }
-
-        function normalizeQuranTextForMatch(text) {
-            if (!text) return '';
-            return text
-                .replace(/[\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g, '')
-                .replace(/[أإآٱ]/g, 'ا')
-                .replace(/ؤ/g, 'و')
-                .replace(/ئ/g, 'ي')
-                .replace(/ى/g, 'ي')
-                .replace(/ة/g, 'ه')
-                .replace(/[^\u0621-\u064A\s]/g, '')
-                .replace(/\s+/g, ' ')
-                .trim();
-        }
-
-        function toEnglishDigits(str) {
-            if (!str) return '';
-            const arabicDigits = '٠١٢٣٤٥٦٧٨٩';
-            return str.toString().replace(/[٠-٩]/g, d => arabicDigits.indexOf(d));
-        }
-
-        // =========================================================================
-        // 3. الإشعارات والتنقل بين الشاشات
-        // =========================================================================
         function showToast(message, type = 'info') {
             const container = document.getElementById('toast-container');
-            const toast = document.createElement('div');
             const colors = {
-                success: 'bg-emerald-800 text-white border-emerald-400',
-                error: 'bg-red-700 text-white border-red-400',
-                info: 'bg-uniform-800 text-amber-50 border-gold-400'
+                success: 'bg-emerald-800 border-emerald-400 text-white',
+                error: 'bg-red-700 border-red-300 text-white',
+                warning: 'bg-amber-600 border-amber-200 text-white',
+                info: 'bg-uniform-900 border-gold-400 text-amber-50'
             };
-            toast.className = `pointer-events-auto px-4 py-3 rounded-2xl shadow-xl border-2 text-sm font-bold flex items-center justify-between gap-3 transition-all duration-300 ${colors[type] || colors.info}`;
-            toast.innerHTML = `<span>${message}</span>`;
-            container.appendChild(toast);
+            const el = document.createElement('div');
+            el.className = `px-4 py-3 rounded-2xl border-2 shadow-xl text-xs sm:text-sm font-bold flex items-center justify-between gap-3 transition-all ${colors[type] || colors.info}`;
+            el.innerHTML = `<span>${message}</span>`;
+            container.appendChild(el);
             setTimeout(() => {
-                toast.style.opacity = '0';
-                setTimeout(() => toast.remove(), 300);
-            }, 3500);
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(-8px)';
+                setTimeout(() => el.remove(), 250);
+            }, 3400);
+        }
+
+        function updateSyncStatusBadge(statusText, isOnline = true) {
+            const pill = document.getElementById('sync-status-pill');
+            if (!pill) return;
+            pill.textContent = statusText;
+            pill.className = isOnline
+                ? 'px-2.5 py-0.5 rounded-full bg-emerald-500/25 border border-emerald-300/50 text-emerald-100 text-[11px] font-bold'
+                : 'px-2.5 py-0.5 rounded-full bg-amber-500/25 border border-amber-300/50 text-amber-100 text-[11px] font-bold';
+        }
+
+        function loadInitialData() {
+            try {
+                const savedCloud = localStorage.getItem(STORAGE_KEYS.CLOUD_URL);
+                appState.cloudUrl = (savedCloud && savedCloud.trim()) ? savedCloud.trim() : DEFAULT_CLOUD_DB_URL;
+                const cloudInput = document.getElementById('cloud-sync-url-input');
+                if (cloudInput) cloudInput.value = appState.cloudUrl;
+            } catch (e) {}
+
+            try {
+                const rawStudent = localStorage.getItem(STORAGE_KEYS.STUDENT);
+                if (rawStudent) {
+                    const parsed = JSON.parse(rawStudent);
+                    if (parsed && parsed.name && parsed.grade) {
+                        appState.student = parsed;
+                    }
+                }
+            } catch (e) {}
+
+            try {
+                const rawSegments = localStorage.getItem(STORAGE_KEYS.SEGMENTS);
+                if (rawSegments) {
+                    const parsedSegments = JSON.parse(rawSegments);
+                    if (Array.isArray(parsedSegments) && parsedSegments.length > 0) {
+                        const existingIds = new Set(parsedSegments.map(s => s.id));
+                        const mergedDefaults = DEFAULT_SEGMENTS.filter(d => !existingIds.has(d.id));
+                        appState.segments = [...parsedSegments, ...mergedDefaults];
+                    } else {
+                        appState.segments = [...DEFAULT_SEGMENTS];
+                    }
+                } else {
+                    appState.segments = [...DEFAULT_SEGMENTS];
+                }
+            } catch (e) {
+                appState.segments = [...DEFAULT_SEGMENTS];
+            }
+
+            try {
+                const rawAttempts = localStorage.getItem(STORAGE_KEYS.ATTEMPTS);
+                if (rawAttempts) {
+                    const parsedAttempts = JSON.parse(rawAttempts);
+                    if (Array.isArray(parsedAttempts)) {
+                        appState.attempts = parsedAttempts;
+                    }
+                }
+            } catch (e) {
+                appState.attempts = [];
+            }
+
+            persistSegmentsLocally();
+            persistAttemptsLocally();
+            syncStudentBanner();
+        }
+
+        function persistSegmentsLocally() {
+            try {
+                localStorage.setItem(STORAGE_KEYS.SEGMENTS, JSON.stringify(appState.segments));
+            } catch (e) {}
+        }
+
+        function persistAttemptsLocally() {
+            try {
+                localStorage.setItem(STORAGE_KEYS.ATTEMPTS, JSON.stringify(appState.attempts));
+            } catch (e) {}
+        }
+
+        function getNormalizedCloudBaseUrl() {
+            const raw = (appState.cloudUrl || '').trim().replace(/\/+$/, '');
+            if (!raw) return '';
+            const match = raw.match(/https:\/\/[a-zA-Z0-9-]+-default-rtdb\.[a-zA-Z0-9.-]*firebaseio\.com/);
+            if (match) return match[0];
+            if (raw.includes('firebaseio.com')) return raw;
+            return '';
+        }
+
+        async function pushAttemptToCloud(attempt) {
+            const baseUrl = getNormalizedCloudBaseUrl();
+            if (!baseUrl) return;
+            try {
+                const safeId = encodeURIComponent(attempt.id);
+                const res = await fetch(`${baseUrl}/rafiqat_alhifz/attempts/${safeId}.json`, {
+                    method: 'PUT',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(attempt)
+                });
+                if (res.ok) {
+                    updateSyncStatusBadge('☁️ متزامن مع السحابة', true);
+                }
+            } catch (err) {
+                updateSyncStatusBadge('💾 محفوظ محلياً (بانتظار الاتصال)', false);
+            }
+        }
+
+        async function pushSegmentToCloud(segment) {
+            const baseUrl = getNormalizedCloudBaseUrl();
+            if (!baseUrl) return;
+            try {
+                const safeId = encodeURIComponent(segment.id);
+                await fetch(`${baseUrl}/rafiqat_alhifz/segments/${safeId}.json`, {
+                    method: 'PUT',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(segment)
+                });
+            } catch (err) {}
+        }
+
+        async function deleteSegmentFromCloud(segmentId) {
+            const baseUrl = getNormalizedCloudBaseUrl();
+            if (!baseUrl) return;
+            try {
+                const safeId = encodeURIComponent(segmentId);
+                await fetch(`${baseUrl}/rafiqat_alhifz/segments/${safeId}.json`, {
+                    method: 'DELETE'
+                });
+            } catch (err) {}
+        }
+
+        async function syncFromCloud(showNotification = false) {
+            const baseUrl = getNormalizedCloudBaseUrl();
+            if (!baseUrl) {
+                updateSyncStatusBadge('💾 تخزين محلي', false);
+                return;
+            }
+
+            try {
+                const [attemptsRes, segmentsRes] = await Promise.all([
+                    fetch(`${baseUrl}/rafiqat_alhifz/attempts.json`),
+                    fetch(`${baseUrl}/rafiqat_alhifz/segments.json`)
+                ]);
+
+                if (attemptsRes.ok) {
+                    const cloudAttemptsData = await attemptsRes.json();
+                    if (cloudAttemptsData && typeof cloudAttemptsData === 'object') {
+                        const cloudList = Object.values(cloudAttemptsData).filter(a => a && a.id);
+                        const byId = new Map();
+                        appState.attempts.forEach(a => byId.set(a.id, a));
+                        cloudList.forEach(a => byId.set(a.id, a));
+                        appState.attempts = Array.from(byId.values()).sort((a, b) => new Date(b.timestamp) - new Date(a.timestamp));
+                        persistAttemptsLocally();
+                    }
+                }
+
+                if (segmentsRes.ok) {
+                    const cloudSegmentsData = await segmentsRes.json();
+                    if (cloudSegmentsData && typeof cloudSegmentsData === 'object') {
+                        const cloudSegList = Object.values(cloudSegmentsData).filter(s => s && s.id && s.isCustom);
+                        const baseIds = new Set(DEFAULT_SEGMENTS.map(d => d.id));
+                        const customMap = new Map();
+                        appState.segments.filter(s => s.isCustom).forEach(s => customMap.set(s.id, s));
+                        cloudSegList.forEach(s => customMap.set(s.id, s));
+                        const defaultsOnly = appState.segments.filter(s => baseIds.has(s.id));
+                        appState.segments = [...defaultsOnly, ...Array.from(customMap.values())];
+                        persistSegmentsLocally();
+                    }
+                }
+
+                updateSyncStatusBadge('☁️ متزامن مع السحابة', true);
+                if (appState.currentView === 'stats') renderStatisticsDashboard();
+                if (appState.currentView === 'practice') {
+                    renderSegmentsList();
+                    updateWorkspaceBestScore();
+                }
+                if (appState.teacherUnlocked) renderTeacherSegmentsList();
+                if (showNotification) showToast('تمت مزامنة البيانات بنجاح من السحابة ☁️', 'success');
+            } catch (err) {
+                updateSyncStatusBadge('💾 وضع محلي نشط', false);
+                if (showNotification) showToast('تعذر الاتصال بالسحابة حالياً، يتم عرض البيانات المحفوظة.', 'warning');
+            }
+        }
+
+        function saveCloudSyncUrl() {
+            const input = document.getElementById('cloud-sync-url-input');
+            const val = (input.value || '').trim();
+            if (!val) {
+                appState.cloudUrl = DEFAULT_CLOUD_DB_URL;
+                input.value = DEFAULT_CLOUD_DB_URL;
+                localStorage.setItem(STORAGE_KEYS.CLOUD_URL, DEFAULT_CLOUD_DB_URL);
+                showToast('تمت استعادة رابط قاعدة البيانات الافتراضي.', 'info');
+                syncFromCloud(true);
+                return;
+            }
+            appState.cloudUrl = val;
+            localStorage.setItem(STORAGE_KEYS.CLOUD_URL, val);
+            const normalized = getNormalizedCloudBaseUrl();
+            if (!normalized) {
+                showToast('يرجى إدخال رابط صحيح لقاعدة البيانات ينتهي بـ firebaseio.com', 'warning');
+                return;
+            }
+            showToast('تم حفظ رابط المزامنة السحابية بنجاح ☁️', 'success');
+            syncFromCloud(true);
         }
 
         function navigateTo(viewName) {
-            const views = ['home', 'practice', 'stats', 'teacher'];
-            views.forEach(v => {
-                const viewEl = document.getElementById(`view-${v}`);
-                if (viewEl) viewEl.classList.add('hidden');
-                const btn = document.getElementById(`nav-${v}`);
-                if (btn) {
-                    btn.classList.remove('bg-white/25', 'ring-2', 'ring-gold-400');
+            stopAudioPlayback();
+            stopVoiceRecitation();
+
+            if (appState.currentView === 'teacher' && viewName !== 'teacher' && appState.teacherUnlocked) {
+                appState.teacherUnlocked = false;
+                updateTeacherLockUI();
+            }
+
+            appState.currentView = viewName;
+            ['home', 'practice', 'stats', 'teacher'].forEach(v => {
+                const sec = document.getElementById(`view-${v}`);
+                const nav = document.getElementById(`nav-${v}`);
+                if (sec) sec.classList.toggle('hidden', v !== viewName);
+                if (nav) {
+                    if (v === viewName) {
+                        nav.classList.add('bg-white/25', 'ring-2', 'ring-gold-400', 'text-white');
+                        nav.classList.remove('text-amber-100');
+                    } else {
+                        nav.classList.remove('bg-white/25', 'ring-2', 'ring-gold-400', 'text-white');
+                        nav.classList.add('text-amber-100');
+                    }
                 }
             });
 
-            const targetView = document.getElementById(`view-${viewName}`);
-            if (targetView) targetView.classList.remove('hidden');
-            const activeBtn = document.getElementById(`nav-${viewName}`);
-            if (activeBtn) {
-                activeBtn.classList.add('bg-white/25', 'ring-2', 'ring-gold-400');
-            }
-
             if (viewName === 'practice') {
-                updatePracticeHeader();
+                syncPracticeHeader();
                 renderSegmentsList();
+                if (!appState.selectedSegment) {
+                    const filtered = getFilteredSegments();
+                    if (filtered.length > 0) selectSegment(filtered[0].id, false);
+                } else {
+                    updateWorkspaceBestScore();
+                }
             } else if (viewName === 'stats') {
                 renderStatisticsDashboard();
+                syncFromCloud(false);
             } else if (viewName === 'teacher') {
-                renderCustomSegmentsInTeacher();
+                updateTeacherLockUI();
+                if (appState.teacherUnlocked) renderTeacherSegmentsList();
             }
+
             window.scrollTo({ top: 0, behavior: 'smooth' });
         }
 
-        // =========================================================================
-        // 4. بوابة الطالبة واسترجاع البيانات تلقائياً
-        // =========================================================================
-        function readStoredStudent() {
-            const keysToCheck = [STORAGE_KEYS.LAST_STUDENT, STORAGE_KEYS.CURRENT_STUDENT];
-            for (const key of keysToCheck) {
-                try {
-                    const raw = readPersistentEntry(key);
-                    if (!raw) continue;
-                    const parsed = JSON.parse(raw);
-                    if (parsed && typeof parsed.studentName === 'string' && parsed.studentName.trim() && typeof parsed.grade === 'string' && parsed.grade.trim()) {
-                        const cleanName = parsed.studentName.trim().replace(/\s+/g, ' ');
-                        const normId = parsed.normalizedId && typeof parsed.normalizedId === 'string' && parsed.normalizedId.trim()
-                            ? parsed.normalizedId.trim()
-                            : normalizeArabicName(cleanName);
-                        return {
-                            studentName: cleanName,
-                            grade: parsed.grade.trim(),
-                            normalizedId: normId
-                        };
-                    }
-                } catch (e) {
-                    console.error('خطأ في قراءة بيانات الطالبة:', e);
-                }
-            }
-            return null;
-        }
-
-        function persistStudentSession(studentObj, syncToDb = true) {
-            if (!studentObj || !studentObj.studentName || !studentObj.grade) return null;
-            const cleanName = studentObj.studentName.trim().replace(/\s+/g, ' ');
-            const normalizedStudent = {
-                studentName: cleanName,
-                grade: studentObj.grade.trim(),
-                normalizedId: normalizeArabicName(cleanName)
-            };
-            appState.currentStudent = normalizedStudent;
-            const serialized = JSON.stringify(normalizedStudent);
-            writePersistentEntry(STORAGE_KEYS.LAST_STUDENT, serialized);
-            writePersistentEntry(STORAGE_KEYS.CURRENT_STUDENT, serialized);
-            if (syncToDb) {
-                upsertStudentRecord(normalizedStudent);
-            }
-            return normalizedStudent;
-        }
-
-        function applyStudentToUI(studentObj) {
-            if (!studentObj) return;
-            const nameInput = document.getElementById('student-name-input');
-            const gradeSelect = document.getElementById('student-grade-select');
+        function syncStudentBanner() {
+            const clearBtn = document.getElementById('btn-clear-student');
             const banner = document.getElementById('returning-student-banner');
             const label = document.getElementById('returning-student-label');
-            const clearBtn = document.getElementById('btn-clear-student');
-            const gradeFilter = document.getElementById('practice-grade-filter');
+            const nameInput = document.getElementById('student-name-input');
+            const gradeSelect = document.getElementById('student-grade-select');
 
-            if (nameInput) nameInput.value = studentObj.studentName;
-            if (gradeSelect) gradeSelect.value = studentObj.grade;
-            if (label) label.textContent = `${studentObj.studentName} (${studentObj.grade})`;
-            if (banner) banner.classList.remove('hidden');
-            if (clearBtn) clearBtn.classList.remove('hidden');
-            if (gradeFilter) gradeFilter.value = studentObj.grade;
-            updatePracticeHeader();
-        }
-
-        function initStudentSession(autoOpenPractice = false) {
-            hydrateAllStorageLayersOnBoot();
-            const currentVisits = parseInt(readPersistentEntry(STORAGE_KEYS.VISITS_COUNT) || '0', 10);
-            writePersistentEntry(STORAGE_KEYS.VISITS_COUNT, (currentVisits + 1).toString());
-
-            const saved = readStoredStudent();
-            if (saved) {
-                const normalized = persistStudentSession(saved, true);
-                applyStudentToUI(normalized);
-                if (autoOpenPractice) {
-                    navigateTo('practice');
-                }
+            if (appState.student && appState.student.name) {
+                if (clearBtn) clearBtn.classList.remove('hidden');
+                if (banner) banner.classList.remove('hidden');
+                if (label) label.textContent = appState.student.name;
+                if (nameInput && !nameInput.value) nameInput.value = appState.student.name;
+                if (gradeSelect && !gradeSelect.value && appState.student.grade) gradeSelect.value = appState.student.grade;
+            } else {
+                if (clearBtn) clearBtn.classList.add('hidden');
+                if (banner) banner.classList.add('hidden');
             }
         }
 
         function handleStudentLogin(event) {
             event.preventDefault();
-            const rawName = document.getElementById('student-name-input').value.trim();
-            const grade = document.getElementById('student-grade-select').value;
+            const nameInput = document.getElementById('student-name-input');
+            const gradeSelect = document.getElementById('student-grade-select');
+            const name = (nameInput.value || '').trim();
+            const grade = (gradeSelect.value || '').trim();
 
-            if (!rawName || !grade) {
-                showToast('يرجى إدخال اسم الطالبة واختيار الصف الدراسي.', 'error');
+            if (!name || !grade) {
+                showToast('يرجى إدخال اسم الطالبة واختيار الصف الدراسي.', 'warning');
                 return;
             }
 
-            const studentObj = persistStudentSession({
-                studentName: rawName,
-                grade: grade
-            }, true);
+            appState.student = { name, grade, updatedAt: new Date().toISOString() };
+            try {
+                localStorage.setItem(STORAGE_KEYS.STUDENT, JSON.stringify(appState.student));
+            } catch (e) {}
 
-            applyStudentToUI(studentObj);
-            showToast(`أهلاً بكِ في رفيقة الحفظ يا ${studentObj.studentName}!`, 'success');
+            syncStudentBanner();
+            const gradeFilter = document.getElementById('practice-grade-filter');
+            if (gradeFilter) gradeFilter.value = grade;
+
+            showToast(`أهلاً بكِ يا ${name} في «رفيقة الحفظ» 🌟`, 'success');
             navigateTo('practice');
         }
 
         function clearCurrentStudent() {
-            appState.currentStudent = null;
-            removePersistentEntry(STORAGE_KEYS.LAST_STUDENT);
-            removePersistentEntry(STORAGE_KEYS.CURRENT_STUDENT);
-            document.getElementById('student-name-input').value = '';
-            document.getElementById('student-grade-select').value = '';
-            document.getElementById('returning-student-banner').classList.add('hidden');
-            document.getElementById('btn-clear-student').classList.add('hidden');
-            document.getElementById('practice-grade-filter').value = 'all';
-            updatePracticeHeader();
-            renderSegmentsList();
-            showToast('تم مسح اسم الطالبة. يمكنكِ إدخال اسم طالبة جديدة الآن.', 'info');
-        }
-
-        function getStudentsDB() {
+            appState.student = null;
             try {
-                return JSON.parse(readPersistentEntry(STORAGE_KEYS.STUDENTS_DB) || '{}');
-            } catch (e) {
-                return {};
-            }
+                localStorage.removeItem(STORAGE_KEYS.STUDENT);
+            } catch (e) {}
+            const nameInput = document.getElementById('student-name-input');
+            const gradeSelect = document.getElementById('student-grade-select');
+            if (nameInput) nameInput.value = '';
+            if (gradeSelect) gradeSelect.value = '';
+            syncStudentBanner();
+            syncPracticeHeader();
+            showToast('تم مسح بيانات الطالبة الحالية.', 'info');
         }
 
-        function saveStudentsDB(db) {
-            writePersistentEntry(STORAGE_KEYS.STUDENTS_DB, JSON.stringify(db));
-        }
-
-        function upsertStudentRecord(studentObj) {
-            const db = getStudentsDB();
-            if (!db[studentObj.normalizedId]) {
-                db[studentObj.normalizedId] = {
-                    normalizedId: studentObj.normalizedId,
-                    displayName: studentObj.studentName,
-                    grade: studentObj.grade,
-                    segments: {}
-                };
-            } else {
-                db[studentObj.normalizedId].displayName = studentObj.studentName;
-                db[studentObj.normalizedId].grade = studentObj.grade;
-            }
-            saveStudentsDB(db);
-        }
-
-        function updatePracticeHeader() {
+        function syncPracticeHeader() {
             const nameEl = document.getElementById('active-student-name');
             const gradeEl = document.getElementById('active-student-grade');
-            if (!appState.currentStudent) {
-                const fallbackStudent = readStoredStudent();
-                if (fallbackStudent) {
-                    appState.currentStudent = fallbackStudent;
-                }
-            }
-            if (appState.currentStudent) {
-                nameEl.textContent = appState.currentStudent.studentName;
-                gradeEl.textContent = appState.currentStudent.grade;
+            if (appState.student && appState.student.name) {
+                nameEl.textContent = appState.student.name;
+                gradeEl.textContent = appState.student.grade || 'غير محدد';
             } else {
                 nameEl.textContent = 'زائرة';
                 gradeEl.textContent = 'جميع الصفوف';
             }
         }
 
-        // =========================================================================
-        // 5. المقاطع القرآنية وجلب النصوص والصوت من api.alquran.cloud
-        // =========================================================================
-        function getAllSegments() {
-            let custom = [];
-            try {
-                custom = JSON.parse(readPersistentEntry(STORAGE_KEYS.CUSTOM_SEGMENTS) || '[]');
-            } catch (e) {
-                custom = [];
-            }
-            return [...DEFAULT_SEGMENTS, ...custom];
+        function getFilteredSegments() {
+            const gradeFilter = document.getElementById('practice-grade-filter')?.value || 'all';
+            const termFilter = document.getElementById('practice-term-filter')?.value || 'all';
+
+            return appState.segments.filter(seg => {
+                const matchGrade = gradeFilter === 'all' || seg.grade === gradeFilter;
+                const matchTerm = termFilter === 'all' || String(seg.term || 1) === String(termFilter);
+                return matchGrade && matchTerm;
+            });
+        }
+
+        function getTermLabel(term) {
+            return String(term) === '2' ? 'الفصل الثاني' : 'الفصل الأول';
         }
 
         function renderSegmentsList() {
             const grid = document.getElementById('segments-grid');
-            const filterGrade = document.getElementById('practice-grade-filter').value;
-            const allSegments = getAllSegments();
-            const filtered = filterGrade === 'all'
-                ? allSegments
-                : allSegments.filter(s => s.grade === filterGrade);
+            if (!grid) return;
+            const list = getFilteredSegments();
 
-            const db = getStudentsDB();
-            const studentRecord = appState.currentStudent ? db[appState.currentStudent.normalizedId] : null;
-
-            if (filtered.length === 0) {
-                grid.innerHTML = `<div class="col-span-full bg-white rounded-2xl p-6 text-center text-uniform-600 border border-uniform-200">لا توجد مقاطع مسجلة لهذا الصف حالياً.</div>`;
+            if (list.length === 0) {
+                grid.innerHTML = `<div class="col-span-full bg-white rounded-2xl p-6 text-center text-uniform-600 font-bold border border-uniform-200">لا توجد مقاطع مطابقة للتصفية الحالية.</div>`;
                 return;
             }
 
-            grid.innerHTML = filtered.map(seg => {
+            grid.innerHTML = list.map(seg => {
                 const isSelected = appState.selectedSegment && appState.selectedSegment.id === seg.id;
-                const segProgress = studentRecord && studentRecord.segments ? studentRecord.segments[seg.id] : null;
-                const bestBadge = segProgress
-                    ? `<span class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-xs font-extrabold">أعلى نتيجة: ${segProgress.bestScore}%</span>`
-                    : `<span class="px-2 py-0.5 rounded-full bg-uniform-100 text-uniform-600 text-xs font-bold">مقرر</span>`;
+                const rangeText = seg.fromAyah === seg.toAyah ? `الآية ${seg.fromAyah}` : `الآيات ${seg.fromAyah} - ${seg.toAyah}`;
+                const termText = getTermLabel(seg.term);
 
                 return `
                     <button type="button" onclick="selectSegment('${seg.id}')"
-                            class="text-right p-4 rounded-2xl border-2 transition shadow-sm hover:shadow-md flex flex-col justify-between gap-3 ${isSelected ? 'bg-emerald-50 border-emerald-700 ring-2 ring-emerald-500/30' : 'bg-white border-uniform-200 hover:border-gold-500'}">
+                            class="text-right p-4 rounded-2xl border-2 transition shadow-sm flex flex-col justify-between gap-2 ${
+                                isSelected
+                                    ? 'bg-emerald-50/90 border-emerald-700 ring-2 ring-emerald-200'
+                                    : 'bg-white border-uniform-200 hover:border-gold-500 hover:bg-amber-50/40'
+                            }">
                         <div>
-                            <div class="flex items-center justify-between gap-1 mb-1.5">
-                                <span class="text-xs font-bold px-2.5 py-0.5 rounded-lg bg-uniform-800 text-amber-100">${seg.grade}</span>
-                                ${bestBadge}
+                            <div class="flex items-center justify-between gap-1.5 flex-wrap">
+                                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-uniform-100 text-uniform-800">${seg.grade}</span>
+                                <span class="px-2 py-0.5 rounded-full text-[11px] font-bold ${String(seg.term) === '2' ? 'bg-emerald-100 text-emerald-800' : 'bg-amber-100 text-amber-800'}">${termText}</span>
                             </div>
-                            <h4 class="text-xl font-extrabold text-uniform-900 font-quran mt-1">سورة ${seg.surahName}</h4>
-                            <p class="text-xs sm:text-sm text-uniform-600 font-bold mt-0.5">الآيات: من ${seg.fromAyah} إلى ${seg.toAyah}</p>
+                            <h4 class="text-lg font-extrabold text-uniform-900 mt-2 font-quran">${seg.surahName}</h4>
+                            <p class="text-xs font-bold text-uniform-600">${rangeText}</p>
                         </div>
-                        <div class="flex items-center justify-between text-xs font-extrabold text-emerald-700 pt-2 border-t border-uniform-100">
-                            <span>استماع وتدريب وتسميع</span>
-                            <span>⬅️</span>
+                        <div class="pt-2 border-t border-uniform-100 flex items-center justify-between text-xs font-bold">
+                            <span class="${isSelected ? 'text-emerald-800' : 'text-emerald-700'}">${isSelected ? '● قيد التدريب الآن' : 'اختيار المقطع ⬅️'}</span>
+                            ${seg.isCustom ? '<span class="text-gold-600">مضاف</span>' : ''}
                         </div>
                     </button>
                 `;
             }).join('');
         }
 
-        async function selectSegment(segmentId) {
-            const segment = getAllSegments().find(s => s.id === segmentId);
-            if (!segment) return;
-
-            if (appState.currentStudent) {
-                persistStudentSession(appState.currentStudent, true);
-            }
+        async function selectSegment(segmentId, shouldScroll = false) {
+            const seg = appState.segments.find(s => s.id === segmentId);
+            if (!seg) return;
 
             stopAudioPlayback();
-            if (appState.isRecording) stopVoiceRecitation();
-
-            appState.selectedSegment = segment;
+            stopVoiceRecitation();
+            appState.selectedSegment = seg;
             appState.memorizationMode = 'show';
-            appState.revealedAyahs.clear();
             appState.revealedWords.clear();
-            appState.hiddenWordIndices.clear();
+            appState.revealedVerses.clear();
+            appState.lastEvaluation = null;
 
-            renderSegmentsList();
+            document.getElementById('evaluation-result-card')?.classList.add('hidden');
+            document.getElementById('recitation-transcript').value = '';
+            appState.finalTranscriptBuffer = '';
+            updateMemorizationModeButtons();
 
-            const ws = document.getElementById('workspace-container');
-            ws.classList.remove('hidden');
-            document.getElementById('ws-grade-badge').textContent = segment.grade;
-            document.getElementById('ws-title').textContent = `سورة ${segment.surahName} (${segment.fromAyah} - ${segment.toAyah})`;
+            const workspace = document.getElementById('workspace-container');
+            workspace.classList.remove('hidden');
 
-            const customBadge = document.getElementById('ws-custom-badge');
-            if (segment.isCustom) customBadge.classList.remove('hidden');
-            else customBadge.classList.add('hidden');
+            const rangeLabel = seg.fromAyah === seg.toAyah ? `الآية ${seg.fromAyah}` : `الآيات ${seg.fromAyah} - ${seg.toAyah}`;
+            document.getElementById('ws-grade-badge').textContent = seg.grade;
+            document.getElementById('ws-term-badge').textContent = getTermLabel(seg.term);
+            document.getElementById('ws-custom-badge').classList.toggle('hidden', !seg.isCustom);
+            document.getElementById('ws-title').textContent = `${seg.surahName} (${rangeLabel})`;
 
             updateWorkspaceBestScore();
-            resetRecitationArea();
-            updateMemorizationButtonsUI();
+            renderSegmentsList();
+            await loadSegmentVerses(seg);
 
-            await fetchSegmentDataFromAPI(segment);
-            ws.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            if (shouldScroll) {
+                workspace.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
         }
 
         function updateWorkspaceBestScore() {
             const el = document.getElementById('ws-best-score');
-            if (!appState.currentStudent || !appState.selectedSegment) {
+            if (!el || !appState.selectedSegment) return;
+
+            const segId = appState.selectedSegment.id;
+            const studentName = appState.student?.name;
+            let relevant = appState.attempts.filter(a => a.segmentId === segId);
+            if (studentName) {
+                const mine = relevant.filter(a => a.studentName === studentName);
+                if (mine.length > 0) relevant = mine;
+            }
+
+            if (relevant.length === 0) {
                 el.textContent = 'لم يتم التسميع بعد';
                 return;
             }
-            const db = getStudentsDB();
-            const rec = db[appState.currentStudent.normalizedId];
-            const segStat = rec && rec.segments ? rec.segments[appState.selectedSegment.id] : null;
-            el.textContent = segStat ? `${segStat.bestScore}% (محاولات: ${segStat.attempts})` : 'لم يتم التسميع بعد';
+            const best = Math.max(...relevant.map(a => Number(a.score || 0)));
+            el.textContent = `${best}%`;
         }
 
-        async function reloadSelectedSegmentAudio() {
-            if (!appState.selectedSegment) return;
-            stopAudioPlayback();
-            await fetchSegmentDataFromAPI(appState.selectedSegment);
+        function toArabicIndicNumber(num) {
+            return String(num).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
         }
 
-        async function fetchSegmentDataFromAPI(segment) {
-            const loadingEl = document.getElementById('ayahs-loading');
-            const displayEl = document.getElementById('ayahs-display');
-            const bismillahEl = document.getElementById('bismillah-banner');
+        async function loadSegmentVerses(seg) {
+            const container = document.getElementById('verses-container');
+            container.innerHTML = `<div class="text-center py-10 text-uniform-600 font-bold">⏳ جاري جلب آيات ${seg.surahName} من المصحف...</div>`;
 
-            loadingEl.classList.remove('hidden');
-            displayEl.innerHTML = '';
-            bismillahEl.classList.add('hidden');
-
-            const reciter = document.getElementById('reciter-select').value || 'ar.alafasy';
-
+            const reciter = document.getElementById('reciter-select')?.value || 'ar.alafasy';
             try {
                 const [textRes, audioRes] = await Promise.all([
-                    fetch(`https://api.alquran.cloud/v1/surah/${segment.surahNumber}/quran-uthmani`),
-                    fetch(`https://api.alquran.cloud/v1/surah/${segment.surahNumber}/${reciter}`)
+                    fetch(`https://api.alquran.cloud/v1/surah/${seg.surahNumber}/quran-uthmani`),
+                    fetch(`https://api.alquran.cloud/v1/surah/${seg.surahNumber}/${reciter}`)
                 ]);
-
-                if (!textRes.ok || !audioRes.ok) {
-                    throw new Error('تعذر جلب البيانات من api.alquran.cloud');
-                }
 
                 const textJson = await textRes.json();
                 const audioJson = await audioRes.json();
 
-                const rawTextAyahs = textJson.data.ayahs || [];
-                const rawAudioAyahs = audioJson.data.ayahs || [];
-
-                const filteredAyahs = rawTextAyahs
-                    .filter(a => a.numberInSurah >= segment.fromAyah && a.numberInSurah <= segment.toAyah)
-                    .map(a => {
-                        const matchingAudio = rawAudioAyahs.find(au => au.numberInSurah === a.numberInSurah);
-                        let cleanText = a.text;
-
-                        if (a.numberInSurah === 1 && segment.surahNumber !== 1 && segment.surahNumber !== 9) {
-                            cleanText = cleanText
-                                .replace(/^بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ\s*/, '')
-                                .replace(/^بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\s*/, '')
-                                .replace(/^بِسْمِ اللهِ الرَّحْمنِ الرَّحِيمِ\s*/, '')
-                                .trim();
-                        }
-
-                        return {
-                            numberInSurah: a.numberInSurah,
-                            text: cleanText,
-                            audio: matchingAudio ? matchingAudio.audio : ''
-                        };
-                    });
-
-                appState.loadedAyahs = filteredAyahs;
-
-                if (segment.fromAyah === 1 && segment.surahNumber !== 9 && segment.surahNumber !== 1) {
-                    bismillahEl.classList.remove('hidden');
+                if (textJson.code !== 200 || !textJson.data?.ayahs) {
+                    throw new Error('تعذر جلب نص السورة');
                 }
 
-                renderAyahsContent();
+                const allAyahs = textJson.data.ayahs;
+                const audioMap = new Map();
+                if (audioJson.code === 200 && Array.isArray(audioJson.data?.ayahs)) {
+                    audioJson.data.ayahs.forEach(a => audioMap.set(a.numberInSurah, a.audio));
+                }
+
+                const filtered = allAyahs.filter(a => a.numberInSurah >= Number(seg.fromAyah) && a.numberInSurah <= Number(seg.toAyah));
+                appState.verses = filtered.map(a => ({
+                    numberInSurah: a.numberInSurah,
+                    text: a.text.trim(),
+                    audioUrl: audioMap.get(a.numberInSurah) || ''
+                }));
+
+                appState.currentAyahIndex = 0;
+                appState.currentRepeatCount = 0;
+                renderVerses();
             } catch (err) {
-                console.error(err);
-                displayEl.innerHTML = `<div class="text-center text-red-700 font-sans text-base p-6 bg-red-50 rounded-2xl border border-red-200">
-                    تعذر تحميل الآيات الكريمة حالياً. يرجى التحقق من الاتصال بالإنترنت وإعادة المحاولة.
-                </div>`;
-            } finally {
-                loadingEl.classList.add('hidden');
+                container.innerHTML = `
+                    <div class="bg-red-50 border border-red-200 rounded-2xl p-6 text-center space-y-3">
+                        <p class="text-red-800 font-bold">تعذر تحميل الآيات حالياً. يرجى التحقق من الاتصال بالإنترنت والمحاولة مرة أخرى.</p>
+                        <button type="button" onclick="loadSegmentVerses(appState.selectedSegment)" class="px-4 py-2 rounded-xl bg-red-700 text-white text-sm font-bold">إعادة المحاولة</button>
+                    </div>
+                `;
             }
         }
 
-        // =========================================================================
-        // 6. أدوات التدرب على الحفظ والإخفاء والتلميحات
-        // =========================================================================
+        function reloadSelectedSegmentAudio() {
+            if (!appState.selectedSegment || appState.verses.length === 0) return;
+            const wasPlaying = appState.isPlayingAudio;
+            const savedIdx = appState.currentAyahIndex;
+            stopAudioPlayback();
+            loadSegmentVerses(appState.selectedSegment).then(() => {
+                appState.currentAyahIndex = Math.min(savedIdx, Math.max(0, appState.verses.length - 1));
+                renderVerses();
+                if (wasPlaying) toggleAudioPlayback();
+            });
+        }
+
+        function renderVerses() {
+            const container = document.getElementById('verses-container');
+            if (!container) return;
+
+            if (!appState.verses || appState.verses.length === 0) {
+                container.innerHTML = `<div class="text-center py-8 text-uniform-600 font-bold">لا توجد آيات في هذا النطاق.</div>`;
+                return;
+            }
+
+            container.innerHTML = appState.verses.map((verse, vIdx) => {
+                const isActiveAudio = appState.isPlayingAudio && appState.currentAyahIndex === vIdx;
+                const isVerseRevealed = appState.revealedVerses.has(vIdx);
+                const hideEntireVerse = appState.memorizationMode === 'hide-all' && !isVerseRevealed;
+
+                const words = verse.text.split(/\s+/).filter(Boolean);
+                const wordsHtml = words.map((word, wIdx) => {
+                    const key = `${vIdx}-${wIdx}`;
+                    const isWordHidden = appState.memorizationMode === 'hide-words' && !appState.revealedWords.has(key);
+                    if (isWordHidden) {
+                        return `<button type="button" onclick="revealSingleWord(${vIdx}, ${wIdx})" title="انقري لكشف الكلمة"
+                                class="inline-block px-3 py-0.5 mx-0.5 rounded-lg bg-amber-100 hover:bg-amber-200 border border-dashed border-amber-500 text-transparent select-none transition align-middle">
+                            ${word}
+                        </button>`;
+                    }
+                    return `<span onclick="revealSingleWord(${vIdx}, ${wIdx})" class="inline-block px-0.5 rounded hover:bg-emerald-50 transition cursor-pointer">${word}</span>`;
+                }).join(' ');
+
+                return `
+                    <div id="verse-card-${vIdx}" class="p-4 sm:p-5 rounded-2xl border transition ${
+                        isActiveAudio
+                            ? 'bg-emerald-50/90 border-emerald-600 ring-2 ring-emerald-200 shadow-md'
+                            : 'bg-white border-uniform-100 hover:border-uniform-200'
+                    }">
+                        <div class="flex items-center justify-between gap-2 mb-2">
+                            <button type="button" onclick="playSpecificAyah(${vIdx})" class="text-xs font-bold px-3 py-1 rounded-full bg-uniform-50 hover:bg-uniform-100 text-uniform-800 border border-uniform-200 transition">
+                                🎧 استماع للآية ${toArabicIndicNumber(verse.numberInSurah)}
+                            </button>
+                            ${appState.memorizationMode === 'hide-all' ? `
+                                <button type="button" onclick="toggleRevealVerse(${vIdx})" class="text-xs font-bold px-3 py-1 rounded-full ${isVerseRevealed ? 'bg-emerald-100 text-emerald-800' : 'bg-amber-100 text-amber-900'} transition">
+                                    ${isVerseRevealed ? '🙈 إخفاء الآية' : '👁️ إظهار الآية'}
+                                </button>
+                            ` : ''}
+                        </div>
+
+                        <div class="quran-text text-2xl sm:text-3xl text-uniform-900 text-right">
+                            ${hideEntireVerse
+                                ? `<button type="button" onclick="toggleRevealVerse(${vIdx})" class="w-full py-4 px-5 rounded-2xl bg-amber-50 hover:bg-amber-100 border-2 border-dashed border-amber-400 text-amber-900 font-sans text-base font-extrabold transition">
+                                    🙈 الآية ${toArabicIndicNumber(verse.numberInSurah)} مخفية للتدريب — اضغطي هنا لإظهارها
+                                </button>`
+                                : `${wordsHtml} <span class="ayah-badge" title="رقم الآية">${toArabicIndicNumber(verse.numberInSurah)}</span>`
+                            }
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
         function setMemorizationMode(mode) {
             appState.memorizationMode = mode;
-            appState.revealedAyahs.clear();
-            appState.revealedWords.clear();
-            appState.hiddenWordIndices.clear();
-
-            if (mode === 'hide-words') {
-                appState.loadedAyahs.forEach((ayah, aIdx) => {
-                    const words = ayah.text.split(/\s+/).filter(Boolean);
-                    words.forEach((_, wIdx) => {
-                        if (wIdx > 0 && (wIdx % 2 === 1 || (aIdx + wIdx) % 3 === 0)) {
-                            appState.hiddenWordIndices.add(`${aIdx}-${wIdx}`);
-                        }
-                    });
-                });
+            if (mode === 'show') {
+                appState.revealedWords.clear();
+                appState.revealedVerses.clear();
             }
-
-            updateMemorizationButtonsUI();
-            renderAyahsContent();
+            updateMemorizationModeButtons();
+            renderVerses();
         }
 
-        function updateMemorizationButtonsUI() {
+        function updateMemorizationModeButtons() {
             const modes = ['show', 'hide-words', 'hide-all'];
             modes.forEach(m => {
                 const btn = document.getElementById(`mode-${m}`);
@@ -1485,848 +1417,690 @@
                     btn.className = 'mem-mode-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white text-uniform-800 border border-uniform-300 hover:bg-uniform-100 transition';
                 }
             });
+        }
 
-            const helperNote = document.getElementById('hide-helper-note');
-            if (appState.memorizationMode === 'show') {
-                helperNote.classList.add('hidden');
+        function revealSingleWord(vIdx, wIdx) {
+            appState.revealedWords.add(`${vIdx}-${wIdx}`);
+            renderVerses();
+        }
+
+        function toggleRevealVerse(vIdx) {
+            if (appState.revealedVerses.has(vIdx)) {
+                appState.revealedVerses.delete(vIdx);
             } else {
-                helperNote.classList.remove('hidden');
+                appState.revealedVerses.add(vIdx);
             }
+            renderVerses();
         }
 
         function revealFirstWordHint() {
-            if (!appState.loadedAyahs.length) return;
+            if (!appState.verses || appState.verses.length === 0) return;
             if (appState.memorizationMode === 'show') {
-                showToast('الآيات ظاهرة بالكامل. اختاري وضع الإخفاء أولاً لاستخدام التلميح.', 'info');
+                appState.memorizationMode = 'hide-words';
+                updateMemorizationModeButtons();
+            }
+            let revealedAny = false;
+            appState.verses.forEach((verse, vIdx) => {
+                const words = verse.text.split(/\s+/).filter(Boolean);
+                if (words.length > 0 && !appState.revealedWords.has(`${vIdx}-0`)) {
+                    appState.revealedWords.add(`${vIdx}-0`);
+                    revealedAny = true;
+                }
+            });
+            renderVerses();
+            showToast(revealedAny ? 'تم إظهار أول كلمة من كل آية كتلميح 💡' : 'أوائل الكلمات ظاهرة بالفعل.', 'info');
+        }
+
+        function updateAudioStatusUI() {
+            const bar = document.getElementById('audio-status-bar');
+            const textEl = document.getElementById('audio-status-text');
+            const repEl = document.getElementById('audio-repeat-counter');
+            const playBtn = document.getElementById('btn-play-pause');
+
+            if (!appState.isPlayingAudio) {
+                bar?.classList.add('hidden');
+                if (playBtn) playBtn.innerHTML = `<span>▶️</span><span>تشغيل التلاوة</span>`;
                 return;
             }
-            appState.loadedAyahs.forEach((_, aIdx) => {
-                appState.revealedWords.add(`${aIdx}-0`);
+
+            bar?.classList.remove('hidden');
+            if (playBtn) playBtn.innerHTML = `<span>⏸️</span><span>إيقاف مؤقت</span>`;
+
+            const verse = appState.verses[appState.currentAyahIndex];
+            const repeatSetting = document.getElementById('repeat-select')?.value || '1';
+            if (textEl && verse) {
+                textEl.textContent = `🎧 جاري تلاوة ${appState.selectedSegment?.surahName || ''} — الآية ${toArabicIndicNumber(verse.numberInSurah)}`;
+            }
+            if (repEl) {
+                repEl.textContent = repeatSetting === 'infinite'
+                    ? `التكرار: ${appState.currentRepeatCount + 1} (مستمر)`
+                    : `التكرار: ${appState.currentRepeatCount + 1} من ${repeatSetting}`;
+            }
+        }
+
+        function playAyahAtIndex(index) {
+            if (!appState.verses || appState.verses.length === 0) return;
+            if (index < 0) index = 0;
+            if (index >= appState.verses.length) {
+                stopAudioPlayback();
+                showToast('اكتملت تلاوة المقطع بنجاح ✨', 'success');
+                return;
+            }
+
+            appState.currentAyahIndex = index;
+            const verse = appState.verses[index];
+            if (!verse.audioUrl) {
+                showToast('الصوت غير متوفر لهذه الآية حالياً.', 'warning');
+                stopAudioPlayback();
+                return;
+            }
+
+            appState.isPlayingAudio = true;
+            appState.audioPlayer.src = verse.audioUrl;
+            appState.audioPlayer.play().catch(() => {
+                showToast('تعذر تشغيل الصوت، يرجى المحاولة مرة أخرى.', 'warning');
+                stopAudioPlayback();
             });
-            renderAyahsContent();
-            showToast('💡 تم إظهار أول كلمة من كل آية كتلميح.', 'success');
+
+            renderVerses();
+            updateAudioStatusUI();
+            document.getElementById(`verse-card-${index}`)?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
         }
 
-        function toggleRevealAyah(aIdx) {
-            if (appState.revealedAyahs.has(aIdx)) {
-                appState.revealedAyahs.delete(aIdx);
-            } else {
-                appState.revealedAyahs.add(aIdx);
-            }
-            renderAyahsContent();
-        }
-
-        function toggleRevealWord(key) {
-            if (appState.revealedWords.has(key)) {
-                appState.revealedWords.delete(key);
-            } else {
-                appState.revealedWords.add(key);
-            }
-            renderAyahsContent();
-        }
-
-        function renderAyahsContent() {
-            const container = document.getElementById('ayahs-display');
-            if (!appState.loadedAyahs.length) return;
-
-            container.innerHTML = appState.loadedAyahs.map((ayah, aIdx) => {
-                const isCurrentAudioAyah = appState.isPlaying && appState.currentAyahIndex === aIdx;
-                const ayahHighlightClass = isCurrentAudioAyah
-                    ? 'bg-amber-100/90 ring-2 ring-gold-500 rounded-2xl px-2 py-1 transition'
-                    : 'transition';
-
-                const words = ayah.text.split(/\s+/).filter(Boolean);
-
-                if (appState.memorizationMode === 'hide-all' && !appState.revealedAyahs.has(aIdx)) {
-                    const firstWordHint = appState.revealedWords.has(`${aIdx}-0`) ? `<span class="text-uniform-900 ml-2">${words[0]} ...</span>` : '';
-                    return `
-                        <span class="inline-block my-1.5 mx-1 ${ayahHighlightClass}">
-                            <span onclick="toggleRevealAyah(${aIdx})" title="اضغطي لكشف الآية"
-                                  class="cursor-pointer inline-flex items-center gap-2 px-4 py-1 rounded-xl bg-uniform-100 hover:bg-uniform-200 border border-dashed border-uniform-400 text-uniform-700 text-lg font-sans font-bold">
-                                ${firstWordHint}
-                                <span>🙈 الآية (${ayah.numberInSurah}) مخفية — اضغطي للكشف</span>
-                            </span>
-                        </span>
-                    `;
-                }
-
-                const renderedWords = words.map((word, wIdx) => {
-                    const key = `${aIdx}-${wIdx}`;
-                    const isHidden = appState.memorizationMode === 'hide-words'
-                        && appState.hiddenWordIndices.has(key)
-                        && !appState.revealedWords.has(key);
-
-                    if (isHidden) {
-                        return `<span onclick="toggleRevealWord('${key}')" title="اضغطي لكشف الكلمة"
-                                      class="cursor-pointer inline-block mx-1 px-3 py-0.5 rounded-lg bg-uniform-200/80 hover:bg-amber-200 border border-dashed border-uniform-500 text-transparent select-none transition">
-                                    ${word}
-                                </span>`;
-                    }
-                    return `<span class="inline-block mx-0.5">${word}</span>`;
-                }).join(' ');
-
-                return `
-                    <span class="${ayahHighlightClass}">
-                        ${renderedWords}
-                        <span class="ayah-badge" title="الآية ${ayah.numberInSurah}">${ayah.numberInSurah}</span>
-                    </span>
-                `;
-            }).join(' ');
-        }
-
-        // =========================================================================
-        // 7. المشغل الصوتي والتكرار والانتقال بين الآيات
-        // =========================================================================
-        const audioPlayer = document.getElementById('quran-audio-player');
-
-        audioPlayer.addEventListener('ended', () => {
-            if (!appState.isPlaying) return;
-
-            const repeatSetting = document.getElementById('repeat-select').value;
-            appState.currentRepeatCount += 1;
+        appState.audioPlayer.addEventListener('ended', () => {
+            if (!appState.isPlayingAudio) return;
+            const repeatSetting = document.getElementById('repeat-select')?.value || '1';
 
             if (repeatSetting === 'infinite') {
-                playAyahAtIndex(appState.currentAyahIndex, true);
+                appState.currentRepeatCount += 1;
+                playAyahAtIndex(appState.currentAyahIndex);
                 return;
             }
 
             const maxRepeats = parseInt(repeatSetting, 10) || 1;
-            if (appState.currentRepeatCount < maxRepeats) {
-                playAyahAtIndex(appState.currentAyahIndex, true);
+            if (appState.currentRepeatCount + 1 < maxRepeats) {
+                appState.currentRepeatCount += 1;
+                playAyahAtIndex(appState.currentAyahIndex);
             } else {
                 appState.currentRepeatCount = 0;
-                if (appState.currentAyahIndex + 1 < appState.loadedAyahs.length) {
-                    playAyahAtIndex(appState.currentAyahIndex + 1, false);
-                } else {
-                    stopAudioPlayback();
-                    showToast('✅ اكتملت تلاوة المقطع القرآني.', 'success');
-                }
+                playAyahAtIndex(appState.currentAyahIndex + 1);
             }
         });
 
         function toggleAudioPlayback() {
-            if (!appState.loadedAyahs.length) {
-                showToast('يرجى اختيار مقطع قرآني أولاً.', 'info');
-                return;
-            }
-            if (appState.isPlaying) {
-                audioPlayer.pause();
-                appState.isPlaying = false;
-                updateAudioControlsUI();
+            if (!appState.verses || appState.verses.length === 0) return;
+            if (appState.isPlayingAudio) {
+                appState.audioPlayer.pause();
+                appState.isPlayingAudio = false;
+                renderVerses();
+                updateAudioStatusUI();
             } else {
-                appState.isPlaying = true;
-                playAyahAtIndex(appState.currentAyahIndex, true);
+                playAyahAtIndex(appState.currentAyahIndex);
             }
         }
 
-        function playAyahAtIndex(index, keepRepeatCount = false) {
-            if (index < 0 || index >= appState.loadedAyahs.length) return;
-            appState.currentAyahIndex = index;
-            if (!keepRepeatCount) appState.currentRepeatCount = 0;
-
-            const ayah = appState.loadedAyahs[index];
-            if (!ayah || !ayah.audio) {
-                showToast('الملف الصوتي لهذه الآية غير متوفر حالياً.', 'error');
-                return;
-            }
-
-            appState.isPlaying = true;
-            audioPlayer.src = ayah.audio;
-            audioPlayer.play().catch(e => {
-                console.error(e);
-                appState.isPlaying = false;
-                updateAudioControlsUI();
-            });
-
-            updateAudioControlsUI();
-            renderAyahsContent();
-        }
-
-        function stopAudioPlayback() {
-            audioPlayer.pause();
-            audioPlayer.currentTime = 0;
-            appState.isPlaying = false;
-            appState.currentAyahIndex = 0;
+        function playSpecificAyah(index) {
             appState.currentRepeatCount = 0;
-            updateAudioControlsUI();
-            renderAyahsContent();
-        }
-
-        function playNextAyah() {
-            if (!appState.loadedAyahs.length) return;
-            const next = Math.min(appState.currentAyahIndex + 1, appState.loadedAyahs.length - 1);
-            playAyahAtIndex(next, false);
+            playAyahAtIndex(index);
         }
 
         function playPrevAyah() {
-            if (!appState.loadedAyahs.length) return;
-            const prev = Math.max(appState.currentAyahIndex - 1, 0);
-            playAyahAtIndex(prev, false);
+            appState.currentRepeatCount = 0;
+            playAyahAtIndex(Math.max(0, appState.currentAyahIndex - 1));
         }
 
-        function updateAudioControlsUI() {
-            const btn = document.getElementById('btn-play-pause');
-            const statusBar = document.getElementById('audio-status-bar');
-            const statusText = document.getElementById('audio-status-text');
-            const repeatCounter = document.getElementById('audio-repeat-counter');
-
-            if (appState.isPlaying) {
-                btn.innerHTML = '<span>⏸️</span><span>إيقاف مؤقت</span>';
-                statusBar.classList.remove('hidden');
-                const ayah = appState.loadedAyahs[appState.currentAyahIndex];
-                statusText.textContent = `🔊 يُتلى الآن: الآية (${ayah ? ayah.numberInSurah : ''}) من سورة ${appState.selectedSegment.surahName}`;
-
-                const repVal = document.getElementById('repeat-select').value;
-                repeatCounter.textContent = repVal === 'infinite'
-                    ? `تكرار مستمر (المرة ${appState.currentRepeatCount + 1})`
-                    : `التكرار ${appState.currentRepeatCount + 1} من ${repVal}`;
-            } else {
-                btn.innerHTML = '<span>▶️</span><span>تشغيل التلاوة</span>';
-                statusBar.classList.add('hidden');
-            }
+        function playNextAyah() {
+            appState.currentRepeatCount = 0;
+            playAyahAtIndex(Math.min(appState.verses.length - 1, appState.currentAyahIndex + 1));
         }
 
-        // =========================================================================
-        // 8. التسميع الصوتي المستمر (بدون انقطاع) والتسميع الكتابي وتصحيح الأخطاء
-        // =========================================================================
-        function updateMicStatusMessage(message, styleMode = 'active') {
-            const micBox = document.getElementById('mic-status-box');
-            if (!micBox) return;
-            micBox.classList.remove('hidden');
-
-            if (styleMode === 'requesting') {
-                micBox.className = 'bg-amber-50 border border-amber-300 rounded-xl p-3 flex items-center gap-3 text-amber-900 text-sm font-bold';
-                micBox.innerHTML = `<span class="w-3 h-3 rounded-full bg-amber-500 animate-pulse"></span><span>${message}</span>`;
-            } else if (styleMode === 'denied') {
-                micBox.className = 'bg-red-50 border border-red-200 rounded-xl p-3 flex items-center gap-3 text-red-800 text-sm font-bold';
-                micBox.innerHTML = `<span>⚠️</span><span>${message}</span>`;
-            } else {
-                micBox.className = 'bg-red-50 border border-red-200 rounded-xl p-3 flex items-center gap-3 text-red-800 text-sm font-bold';
-                micBox.innerHTML = `<span class="w-3 h-3 rounded-full bg-red-600 animate-ping"></span><span>${message}</span>`;
-            }
+        function stopAudioPlayback() {
+            appState.isPlayingAudio = false;
+            appState.currentRepeatCount = 0;
+            try {
+                appState.audioPlayer.pause();
+                appState.audioPlayer.currentTime = 0;
+            } catch (e) {}
+            renderVerses();
+            updateAudioStatusUI();
         }
 
-        function switchRecitationTab(tab) {
-            const voicePanel = document.getElementById('recitation-voice-panel');
-            const textPanel = document.getElementById('recitation-text-panel');
-            const btnVoice = document.getElementById('tab-voice');
-            const btnText = document.getElementById('tab-text');
-
-            if (tab === 'voice') {
-                voicePanel.classList.remove('hidden');
-                textPanel.classList.add('hidden');
-                btnVoice.className = 'px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-bold bg-emerald-700 text-white transition';
-                btnText.className = 'px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-bold text-uniform-700 hover:bg-uniform-100 transition';
-            } else {
-                if (appState.isRecording) stopVoiceRecitation();
-                voicePanel.classList.add('hidden');
-                textPanel.classList.remove('hidden');
-                btnText.className = 'px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-bold bg-emerald-700 text-white transition';
-                btnVoice.className = 'px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-bold text-uniform-700 hover:bg-uniform-100 transition';
+        function initSpeechRecognition() {
+            const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
+            const noteEl = document.getElementById('speech-support-note');
+            if (!SpeechRec) {
+                if (noteEl) {
+                    noteEl.classList.remove('hidden');
+                    noteEl.textContent = 'ملاحظة: التسميع الصوتي المباشر يعمل بأفضل شكل في متصفح Chrome أو Edge، ويمكنكِ أيضاً كتابة النص أو لصقه للتقييم الفوري.';
+                }
+                return null;
             }
+
+            const rec = new SpeechRec();
+            rec.lang = 'ar-SA';
+            rec.continuous = true;
+            rec.interimResults = true;
+
+            rec.onresult = (event) => {
+                let interim = '';
+                for (let i = event.resultIndex; i < event.results.length; i++) {
+                    const transcript = event.results[i][0].transcript;
+                    if (event.results[i].isFinal) {
+                        appState.finalTranscriptBuffer += (appState.finalTranscriptBuffer ? ' ' : '') + transcript.trim();
+                    } else {
+                        interim += transcript;
+                    }
+                }
+                const textarea = document.getElementById('recitation-transcript');
+                if (textarea) {
+                    textarea.value = (appState.finalTranscriptBuffer + (interim ? ' ' + interim : '')).trim();
+                }
+            };
+
+            rec.onerror = (event) => {
+                if (event.error === 'not-allowed') {
+                    showToast('يرجى السماح بالوصول إلى الميكروفون لتفعيل التسميع الصوتي.', 'warning');
+                }
+                stopVoiceRecitation();
+            };
+
+            rec.onend = () => {
+                if (appState.isRecognizing) {
+                    try {
+                        rec.start();
+                    } catch (e) {
+                        stopVoiceRecitation();
+                    }
+                }
+            };
+
+            return rec;
         }
 
-        async function startVoiceRecitation() {
-            if (!appState.selectedSegment || !appState.loadedAyahs.length) {
-                showToast('يرجى اختيار مقطع قرآني أولاً.', 'error');
-                return;
-            }
-
-            if (appState.currentStudent) {
-                persistStudentSession(appState.currentStudent, true);
-            }
-
-            const SpeechRecognitionAPI = window.SpeechRecognition || window.webkitSpeechRecognition;
-            if (!SpeechRecognitionAPI) {
-                updateMicStatusMessage('التعرّف الصوتي غير مدعوم في هذا المتصفح، يمكنكِ استخدام التسميع الكتابي أدناه.', 'denied');
-                showToast('التعرّف الصوتي غير مدعوم هنا، يمكنكِ استخدام التسميع الكتابي.', 'info');
-                switchRecitationTab('text');
+        function toggleVoiceRecitation() {
+            if (appState.isRecognizing) {
+                stopVoiceRecitation();
+                showToast('تم إيقاف التسميع الصوتي.', 'info');
                 return;
             }
 
             stopAudioPlayback();
-            setMemorizationMode('hide-all');
-
-            appState.isRecording = true;
-            appState.accumulatedTranscript = '';
-            appState.interimTranscript = '';
-
-            document.getElementById('btn-start-recite').classList.add('hidden');
-            document.getElementById('btn-stop-recite').classList.remove('hidden');
-            document.getElementById('recitation-result-card').classList.add('hidden');
-            document.getElementById('live-transcript-display').innerHTML = '<span class="text-emerald-700 font-sans text-sm">جاري طلب إذن الميكروفون...</span>';
-            updateMicStatusMessage('جاري طلب إذن الميكروفون...', 'requesting');
-
-            if (navigator.mediaDevices && typeof navigator.mediaDevices.getUserMedia === 'function') {
-                try {
-                    const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
-                    stream.getTracks().forEach(track => track.stop());
-                } catch (permErr) {
-                    appState.isRecording = false;
-                    updateRecordingUIStopped();
-                    const errMsg = (permErr && permErr.name === 'NotFoundError')
-                        ? 'لم يتم العثور على ميكروفون، يمكنكِ استخدام التسميع الكتابي أدناه.'
-                        : 'تم رفض إذن الميكروفون أو تعذر الوصول إليه، يمكنكِ المحاولة أو استخدام التسميع الكتابي.';
-                    updateMicStatusMessage(errMsg, 'denied');
-                    document.getElementById('live-transcript-display').innerHTML = `<span class="text-red-700 font-sans text-sm">${errMsg}</span>`;
-                    showToast(errMsg, 'error');
-                    return;
-                }
+            if (!appState.recognition) {
+                appState.recognition = initSpeechRecognition();
+            }
+            if (!appState.recognition) {
+                showToast('المتصفح الحالي لا يدعم التسميع الصوتي المباشر، يمكنكِ الكتابة في المربع للتقييم.', 'warning');
+                return;
             }
 
-            if (!appState.isRecording) return;
-
-            updateMicStatusMessage('الميكروفون نشط ويستمع لتلاوتكِ باستمرار... اضغطي «إنهاء التسميع» عند الانتهاء.', 'active');
-            document.getElementById('live-transcript-display').innerHTML = '<span class="text-emerald-700 font-sans text-sm">ابدئي التلاوة الآن...</span>';
-            initAndRunSpeechRecognition(SpeechRecognitionAPI);
-        }
-
-        function initAndRunSpeechRecognition(SpeechRecognitionAPI) {
-            const recognition = new SpeechRecognitionAPI();
-            recognition.lang = 'ar-SA';
-            recognition.continuous = true;
-            recognition.interimResults = true;
-
-            recognition.onresult = (event) => {
-                let currentInterim = '';
-                for (let i = event.resultIndex; i < event.results.length; i++) {
-                    const transcriptPiece = event.results[i][0].transcript;
-                    if (event.results[i].isFinal) {
-                        appState.accumulatedTranscript = (appState.accumulatedTranscript + ' ' + transcriptPiece).trim();
-                    } else {
-                        currentInterim += transcriptPiece;
-                    }
-                }
-                appState.interimTranscript = currentInterim;
-
-                const fullDisplay = (appState.accumulatedTranscript + ' ' + appState.interimTranscript).trim();
-                document.getElementById('live-transcript-display').textContent = fullDisplay || '...';
-            };
-
-            recognition.onerror = (event) => {
-                const errCode = event && event.error ? event.error : '';
-                if (errCode === 'not-allowed' || errCode === 'service-not-allowed') {
-                    appState.isRecording = false;
-                    updateRecordingUIStopped();
-                    updateMicStatusMessage('تم رفض إذن الميكروفون، يمكنكِ المحاولة أو استخدام التسميع الكتابي.', 'denied');
-                    showToast('تم رفض إذن الميكروفون.', 'error');
-                } else if (errCode === 'audio-capture') {
-                    appState.isRecording = false;
-                    updateRecordingUIStopped();
-                    updateMicStatusMessage('تعذر التقاط الصوت من الميكروفون، يمكنكِ استخدام التسميع الكتابي.', 'denied');
-                } else if (errCode === 'network') {
-                    updateMicStatusMessage('تنبيه شبكة مؤقت في التعرّف الصوتي، يستمر الاستماع تلقائياً...', 'requesting');
-                } else if (errCode === 'no-speech') {
-                    updateMicStatusMessage('لم يُسمع صوت بعد، تابعي التلاوة وسيستمر الاستماع تلقائياً...', 'active');
-                }
-            };
-
-            recognition.onend = () => {
-                if (appState.isRecording) {
-                    try {
-                        recognition.start();
-                    } catch (e) {
-                        setTimeout(() => {
-                            if (appState.isRecording) {
-                                try { recognition.start(); } catch (_) {}
-                            }
-                        }, 200);
-                    }
-                }
-            };
-
-            appState.recognition = recognition;
+            const textarea = document.getElementById('recitation-transcript');
+            appState.finalTranscriptBuffer = (textarea?.value || '').trim();
             try {
-                recognition.start();
+                appState.recognition.start();
+                appState.isRecognizing = true;
+                const btn = document.getElementById('btn-toggle-recitation');
+                const label = document.getElementById('rec-label');
+                if (btn) btn.classList.add('recording-pulse', 'bg-red-700');
+                if (label) label.textContent = 'إيقاف التسميع الصوتي';
+                showToast('🎙️ بدأ التسميع الصوتي المستمر، اقرئي بصوت واضح...', 'success');
             } catch (e) {
-                console.error(e);
+                showToast('تعذر تشغيل الميكروفون، تحققي من الأذونات.', 'warning');
             }
         }
 
         function stopVoiceRecitation() {
-            appState.isRecording = false;
-            if (appState.recognition) {
-                try {
-                    appState.recognition.stop();
-                } catch (e) {}
-            }
-            updateRecordingUIStopped();
-
-            const finalSpoken = (appState.accumulatedTranscript + ' ' + appState.interimTranscript).trim();
-            if (!finalSpoken) {
-                showToast('لم يتم التقاط أي صوت. حاولي مرة أخرى أو استخدمي التسميع الكتابي.', 'info');
-                return;
-            }
-
-            evaluateAndScoreRecitation(finalSpoken);
-        }
-
-        function updateRecordingUIStopped() {
-            document.getElementById('btn-start-recite').classList.remove('hidden');
-            document.getElementById('btn-stop-recite').classList.add('hidden');
-            document.getElementById('mic-status-box').classList.add('hidden');
-        }
-
-        function evaluateWrittenRecitation() {
-            const text = document.getElementById('written-recitation-input').value.trim();
-            if (!text) {
-                showToast('يرجى كتابة الآيات أولاً قبل التصحيح.', 'error');
-                return;
-            }
-            evaluateAndScoreRecitation(text);
+            appState.isRecognizing = false;
+            try {
+                if (appState.recognition) appState.recognition.stop();
+            } catch (e) {}
+            const btn = document.getElementById('btn-toggle-recitation');
+            const label = document.getElementById('rec-label');
+            if (btn) btn.classList.remove('recording-pulse', 'bg-red-700');
+            if (label) label.textContent = 'بدء التسميع الصوتي';
         }
 
         function resetRecitationArea() {
-            if (appState.isRecording) {
-                appState.isRecording = false;
-                if (appState.recognition) {
-                    try { appState.recognition.stop(); } catch (e) {}
-                }
-                updateRecordingUIStopped();
-            }
-            appState.accumulatedTranscript = '';
-            appState.interimTranscript = '';
-            document.getElementById('live-transcript-display').innerHTML = '<span class="text-gray-400 font-sans text-sm">سيظهر كلامكِ هنا فور بدء التسميع...</span>';
-            document.getElementById('written-recitation-input').value = '';
-            document.getElementById('recitation-result-card').classList.add('hidden');
+            stopVoiceRecitation();
+            appState.finalTranscriptBuffer = '';
+            appState.lastEvaluation = null;
+            const textarea = document.getElementById('recitation-transcript');
+            if (textarea) textarea.value = '';
+            document.getElementById('evaluation-result-card')?.classList.add('hidden');
         }
 
-        function evaluateAndScoreRecitation(spokenRawText) {
-            if (!appState.loadedAyahs.length) return;
-
-            const expectedTokens = [];
-            appState.loadedAyahs.forEach(ayah => {
-                const rawWords = ayah.text.split(/\s+/).filter(Boolean);
-                rawWords.forEach(w => {
-                    const norm = normalizeQuranTextForMatch(w);
-                    if (norm) {
-                        expectedTokens.push({ display: w, norm: norm });
-                    }
-                });
-            });
-
-            let cleanedSpoken = normalizeQuranTextForMatch(spokenRawText);
-            cleanedSpoken = cleanedSpoken.replace(/^بسم الله الرحمن الرحيم\s*/, '');
-            const spokenWords = cleanedSpoken.split(/\s+/).filter(Boolean);
-
-            const m = expectedTokens.length;
-            const n = spokenWords.length;
-            const dp = Array.from({ length: m + 1 }, () => new Array(n + 1).fill(0));
-
-            for (let i = 1; i <= m; i++) {
-                for (let j = 1; j <= n; j++) {
-                    if (isArabicWordMatch(expectedTokens[i - 1].norm, spokenWords[j - 1])) {
-                        dp[i][j] = dp[i - 1][j - 1] + 1;
-                    } else {
-                        dp[i][j] = Math.max(dp[i - 1][j], dp[i][j - 1]);
-                    }
-                }
-            }
-
-            const matchedIndices = new Set();
-            let i = m, j = n;
-            while (i > 0 && j > 0) {
-                if (isArabicWordMatch(expectedTokens[i - 1].norm, spokenWords[j - 1])) {
-                    matchedIndices.add(i - 1);
-                    i--;
-                    j--;
-                } else if (dp[i - 1][j] >= dp[i][j - 1]) {
-                    i--;
-                } else {
-                    j--;
-                }
-            }
-
-            const correctCount = matchedIndices.size;
-            const accuracy = m > 0 ? Math.round((correctCount / m) * 100) : 0;
-
-            const diffContainer = document.getElementById('result-words-diff');
-            diffContainer.innerHTML = expectedTokens.map((tok, idx) => {
-                if (matchedIndices.has(idx)) {
-                    return `<span class="inline-block mx-1 px-1.5 py-0.5 rounded-lg bg-emerald-100 text-emerald-900 border border-emerald-300">${tok.display}</span>`;
-                } else {
-                    return `<span class="inline-block mx-1 px-1.5 py-0.5 rounded-lg bg-red-100 text-red-800 border border-red-300 underline decoration-wavy decoration-red-500" title="كلمة خطأ أو فائتة">${tok.display}</span>`;
-                }
-            }).join(' ');
-
-            document.getElementById('result-accuracy-score').textContent = `${accuracy}%`;
-
-            let feedback = '';
-            if (accuracy >= 90) feedback = '🌟 ممتازة! حفظ متقن وتلاوة رائعة، بارك الله فيكِ.';
-            else if (accuracy >= 75) feedback = '👏 أحسنتِ! راجعي الكلمات المحددة باللون الأحمر لإتقانها.';
-            else if (accuracy >= 50) feedback = '💪 بداية طيبة! استمعي وكرري الآيات ثم أعيدي التسميع.';
-            else feedback = '📖 تحتاجين لمزيد من الاستماع والتكرار، حاولي مرة أخرى.';
-
-            document.getElementById('result-feedback-msg').textContent = feedback;
-            document.getElementById('recitation-result-card').classList.remove('hidden');
-
-            setMemorizationMode('show');
-            recordStudentAttemptScore(accuracy);
+        function normalizeArabicWord(word) {
+            return (word || '')
+                .replace(/[\u064B-\u065F\u0670\u06D6-\u06ED]/g, '')
+                .replace(/[إأآا]/g, 'ا')
+                .replace(/ى/g, 'ي')
+                .replace(/ة/g, 'ه')
+                .replace(/ؤ/g, 'و')
+                .replace(/ئ/g, 'ي')
+                .replace(/[^\u0621-\u064A0-9]/g, '')
+                .trim();
         }
 
-        function isArabicWordMatch(expectedNorm, spokenNorm) {
-            if (expectedNorm === spokenNorm) return true;
-            const stripMidAlif = s => s.replace(/(.)ا(.)/g, '$1$2');
-            return stripMidAlif(expectedNorm) === stripMidAlif(spokenNorm);
-        }
-
-        function recordStudentAttemptScore(score) {
-            if (!appState.currentStudent || !appState.selectedSegment) {
-                showToast('ملاحظة: سجّلي اسمكِ في بوابة الطالبة لحفظ نتيجتكِ ضمن الإحصائيات.', 'info');
+        function evaluateCurrentRecitation() {
+            stopVoiceRecitation();
+            if (!appState.selectedSegment || !appState.verses || appState.verses.length === 0) {
+                showToast('يرجى اختيار مقطع قرآني أولاً.', 'warning');
                 return;
             }
 
-            const db = getStudentsDB();
-            const id = appState.currentStudent.normalizedId;
-            if (!db[id]) {
-                upsertStudentRecord(appState.currentStudent);
+            const textarea = document.getElementById('recitation-transcript');
+            const spokenText = (textarea?.value || '').trim();
+            if (!spokenText) {
+                showToast('يرجى التسميع بالصوت أو كتابة نص التسميع قبل التقييم.', 'warning');
+                return;
             }
 
-            const studentRec = getStudentsDB()[id];
-            const segId = appState.selectedSegment.id;
+            const targetWordsRaw = appState.verses.flatMap(v => v.text.split(/\s+/).filter(Boolean));
+            const spokenWordsRaw = spokenText.split(/\s+/).filter(Boolean);
 
-            if (!studentRec.segments[segId]) {
-                studentRec.segments[segId] = {
-                    preScore: score,
-                    bestScore: score,
-                    attempts: 1
-                };
+            const targetNorm = targetWordsRaw.map(normalizeArabicWord);
+            const spokenNorm = spokenWordsRaw.map(normalizeArabicWord);
+
+            const m = targetNorm.length;
+            const n = spokenNorm.length;
+            const dp = Array.from({ length: m + 1 }, () => Array(n + 1).fill(0));
+
+            for (let i = m - 1; i >= 0; i--) {
+                for (let j = n - 1; j >= 0; j--) {
+                    if (targetNorm[i] && targetNorm[i] === spokenNorm[j]) {
+                        dp[i][j] = 1 + dp[i + 1][j + 1];
+                    } else {
+                        dp[i][j] = Math.max(dp[i + 1][j], dp[i][j + 1]);
+                    }
+                }
+            }
+
+            const matchedCount = dp[0][0];
+            const score = m > 0 ? Math.min(100, Math.round((matchedCount / m) * 100)) : 0;
+
+            const breakdownItems = [];
+            let i = 0, j = 0;
+            while (i < m && j < n) {
+                if (targetNorm[i] && targetNorm[i] === spokenNorm[j]) {
+                    breakdownItems.push({ word: targetWordsRaw[i], status: 'correct' });
+                    i++;
+                    j++;
+                } else if (dp[i + 1][j] >= dp[i][j + 1]) {
+                    breakdownItems.push({ word: targetWordsRaw[i], status: 'missed' });
+                    i++;
+                } else {
+                    breakdownItems.push({ word: spokenWordsRaw[j], status: 'wrong' });
+                    j++;
+                }
+            }
+            while (i < m) {
+                breakdownItems.push({ word: targetWordsRaw[i], status: 'missed' });
+                i++;
+            }
+            while (j < n) {
+                breakdownItems.push({ word: spokenWordsRaw[j], status: 'wrong' });
+                j++;
+            }
+
+            const card = document.getElementById('evaluation-result-card');
+            const titleEl = document.getElementById('eval-feedback-title');
+            const subEl = document.getElementById('eval-feedback-subtitle');
+            const scoreEl = document.getElementById('eval-score-percent');
+            const wordsBox = document.getElementById('eval-word-breakdown');
+
+            card.classList.remove('hidden');
+            scoreEl.textContent = `${score}%`;
+
+            if (score >= 90) {
+                titleEl.textContent = 'ما شاء الله! حفظ متقن ومتميز 🌟';
+                subEl.textContent = 'تطابق عالٍ جداً مع نص الآيات الكريمة، استمري على هذا التألق.';
+            } else if (score >= 75) {
+                titleEl.textContent = 'أحسنتِ! حفظ جيد جداً 👏';
+                subEl.textContent = 'راجعي الكلمات المظللة باللون الأحمر أو الأصفر لإتمام الإتقان.';
             } else {
-                studentRec.segments[segId].attempts += 1;
-                if (score > studentRec.segments[segId].bestScore) {
-                    studentRec.segments[segId].bestScore = score;
-                }
+                titleEl.textContent = 'بداية طيبة، نحتاج إلى مراجعة إضافية 💪';
+                subEl.textContent = 'استمعي للتلاوة وتدرّبي بالإخفاء ثم أعيدي التسميع لتعزيز الدقة.';
             }
 
-            const updatedDb = getStudentsDB();
-            updatedDb[id] = studentRec;
-            saveStudentsDB(updatedDb);
-
-            updateWorkspaceBestScore();
-            renderSegmentsList();
-        }
-
-        // =========================================================================
-        // 9. الإحصائيات وقياس الأثر
-        // =========================================================================
-        function calculateStatistics() {
-            const visits = parseInt(readPersistentEntry(STORAGE_KEYS.VISITS_COUNT) || '0', 10);
-            const db = getStudentsDB();
-            const studentsList = Object.values(db);
-            const totalStudents = studentsList.length;
-
-            const grades = ['سادس ابتدائي', 'أول إعدادي', 'ثاني إعدادي', 'ثالث إعدادي'];
-            const gradeCounts = {
-                'سادس ابتدائي': 0,
-                'أول إعدادي': 0,
-                'ثاني إعدادي': 0,
-                'ثالث إعدادي': 0
-            };
-
-            let totalPreSum = 0;
-            let totalBestSum = 0;
-            let evaluatedSegmentsCount = 0;
-
-            const studentSummaries = [];
-
-            studentsList.forEach(st => {
-                if (gradeCounts.hasOwnProperty(st.grade)) {
-                    gradeCounts[st.grade] += 1;
+            wordsBox.innerHTML = breakdownItems.map(item => {
+                if (item.status === 'correct') {
+                    return `<span class="px-2.5 py-1 rounded-xl bg-emerald-100 text-emerald-900 border border-emerald-300">${item.word}</span>`;
                 }
+                if (item.status === 'wrong') {
+                    return `<span class="px-2.5 py-1 rounded-xl bg-red-100 text-red-900 border border-red-300" title="كلمة غير مطابقة">${item.word}</span>`;
+                }
+                return `<span class="px-2.5 py-1 rounded-xl bg-amber-100 text-amber-900 border border-amber-300" title="كلمة فائتة">${item.word}</span>`;
+            }).join('');
 
-                const segEntries = Object.values(st.segments || {});
-                let stPreSum = 0;
-                let stBestSum = 0;
+            const studentName = appState.student?.name || 'طالبة زائرة';
+            const studentGrade = appState.student?.grade || appState.selectedSegment.grade;
 
-                segEntries.forEach(entry => {
-                    stPreSum += entry.preScore;
-                    stBestSum += entry.bestScore;
-                    totalPreSum += entry.preScore;
-                    totalBestSum += entry.bestScore;
-                    evaluatedSegmentsCount += 1;
-                });
-
-                const avgPre = segEntries.length > 0 ? Math.round(stPreSum / segEntries.length) : 0;
-                const avgBest = segEntries.length > 0 ? Math.round(stBestSum / segEntries.length) : 0;
-                const impact = Math.max(0, avgBest - avgPre);
-
-                studentSummaries.push({
-                    name: st.displayName,
-                    grade: st.grade,
-                    avgPre,
-                    avgBest,
-                    impact,
-                    hasAttempts: segEntries.length > 0
-                });
-            });
-
-            const avgProgress = evaluatedSegmentsCount > 0 ? Math.round(totalBestSum / evaluatedSegmentsCount) : 0;
-            const avgPreOverall = evaluatedSegmentsCount > 0 ? Math.round(totalPreSum / evaluatedSegmentsCount) : 0;
-            const impactScore = evaluatedSegmentsCount > 0 ? Math.max(0, avgProgress - avgPreOverall) : 0;
-
-            return {
-                visits,
-                totalStudents,
-                gradeCounts,
-                grades,
-                avgProgress,
-                avgPreOverall,
-                impactScore,
-                evaluatedSegmentsCount,
-                studentSummaries
+            const attemptRecord = {
+                id: `att-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
+                studentName,
+                studentGrade,
+                segmentId: appState.selectedSegment.id,
+                segmentTitle: `${appState.selectedSegment.surahName} (${appState.selectedSegment.fromAyah}-${appState.selectedSegment.toAyah})`,
+                term: appState.selectedSegment.term || 1,
+                score,
+                matchedWords: matchedCount,
+                totalWords: m,
+                timestamp: new Date().toISOString()
             };
+
+            appState.attempts.unshift(attemptRecord);
+            persistAttemptsLocally();
+            pushAttemptToCloud(attemptRecord);
+            updateWorkspaceBestScore();
+
+            showToast(`تم حفظ نتيجة التسميع (${score}%) بنجاح ✅`, 'success');
         }
 
         function renderStatisticsDashboard() {
-            const stats = calculateStatistics();
+            const gradeFilter = document.getElementById('stats-grade-filter')?.value || 'all';
+            const filteredAttempts = gradeFilter === 'all'
+                ? appState.attempts
+                : appState.attempts.filter(a => a.studentGrade === gradeFilter);
 
-            document.getElementById('stat-visits').textContent = stats.visits;
-            document.getElementById('stat-students').textContent = stats.totalStudents;
-            document.getElementById('stat-avg-progress').textContent = `${stats.avgProgress}%`;
-            document.getElementById('stat-impact').textContent = `${stats.impactScore}%`;
+            const studentMap = new Map();
+            filteredAttempts.forEach(a => {
+                const key = `${(a.studentName || '').trim()}||${(a.studentGrade || '').trim()}`;
+                if (!studentMap.has(key)) {
+                    studentMap.set(key, {
+                        name: a.studentName || 'طالبة',
+                        grade: a.studentGrade || 'غير محدد',
+                        attemptsCount: 0,
+                        scoreSum: 0,
+                        bestScore: 0,
+                        lastTimestamp: a.timestamp
+                    });
+                }
+                const entry = studentMap.get(key);
+                entry.attemptsCount += 1;
+                entry.scoreSum += Number(a.score || 0);
+                entry.bestScore = Math.max(entry.bestScore, Number(a.score || 0));
+                if (new Date(a.timestamp) > new Date(entry.lastTimestamp)) {
+                    entry.lastTimestamp = a.timestamp;
+                }
+            });
 
-            document.getElementById('stat-impact-detail').textContent = stats.evaluatedSegmentsCount > 0
-                ? `من ${stats.avgPreOverall}% (أداء قبلي) إلى ${stats.avgProgress}% (أعلى نتيجة بعد التدريب)`
-                : 'مقارنة الأداء القبلي بالنتائج الأعلى المحققة';
+            if (appState.student?.name && (gradeFilter === 'all' || appState.student.grade === gradeFilter)) {
+                const currentKey = `${appState.student.name.trim()}||${(appState.student.grade || '').trim()}`;
+                if (!studentMap.has(currentKey)) {
+                    studentMap.set(currentKey, {
+                        name: appState.student.name,
+                        grade: appState.student.grade || 'غير محدد',
+                        attemptsCount: 0,
+                        scoreSum: 0,
+                        bestScore: 0,
+                        lastTimestamp: appState.student.updatedAt || new Date().toISOString()
+                    });
+                }
+            }
 
-            const barsContainer = document.getElementById('grade-distribution-bars');
-            barsContainer.innerHTML = stats.grades.map(g => {
-                const count = stats.gradeCounts[g] || 0;
-                const pct = stats.totalStudents > 0 ? Math.round((count / stats.totalStudents) * 100) : 0;
+            const studentsList = Array.from(studentMap.values()).map(s => ({
+                ...s,
+                avgScore: s.attemptsCount > 0 ? Math.round(s.scoreSum / s.attemptsCount) : 0
+            })).sort((a, b) => b.avgScore - a.avgScore || b.attemptsCount - a.attemptsCount);
+
+            const totalAttempts = filteredAttempts.length;
+            const avgAccuracy = totalAttempts > 0
+                ? Math.round(filteredAttempts.reduce((acc, item) => acc + Number(item.score || 0), 0) / totalAttempts)
+                : 0;
+            const masteredCount = filteredAttempts.filter(item => Number(item.score || 0) >= 80).length;
+            const masteryRate = totalAttempts > 0 ? Math.round((masteredCount / totalAttempts) * 100) : 0;
+
+            document.getElementById('kpi-total-students').textContent = studentsList.length;
+            document.getElementById('kpi-total-attempts').textContent = totalAttempts;
+            document.getElementById('kpi-avg-accuracy').textContent = `${avgAccuracy}%`;
+            document.getElementById('kpi-mastery-rate').textContent = `${masteryRate}%`;
+
+            const grades = ['سادس ابتدائي', 'أول إعدادي', 'ثاني إعدادي', 'ثالث إعدادي'];
+            const barsContainer = document.getElementById('grade-performance-bars');
+            barsContainer.innerHTML = grades.map(g => {
+                const gAttempts = appState.attempts.filter(a => a.studentGrade === g);
+                const gAvg = gAttempts.length > 0
+                    ? Math.round(gAttempts.reduce((sum, item) => sum + Number(item.score || 0), 0) / gAttempts.length)
+                    : 0;
                 return `
-                    <div>
-                        <div class="flex justify-between text-xs font-bold text-uniform-800 mb-1">
-                            <span>${g}</span>
-                            <span>${count} طالبة (${pct}%)</span>
+                    <div class="space-y-1.5">
+                        <div class="flex items-center justify-between text-xs sm:text-sm font-bold">
+                            <span class="text-uniform-800">${g} <span class="text-uniform-500 font-semibold">(${gAttempts.length} محاولة)</span></span>
+                            <span class="text-emerald-700">${gAvg}%</span>
                         </div>
-                        <div class="w-full h-3 bg-uniform-200 rounded-full overflow-hidden">
-                            <div class="h-full bg-gradient-to-l from-emerald-700 to-uniform-700 rounded-full transition-all duration-500" style="width: ${pct}%"></div>
+                        <div class="w-full h-3.5 rounded-full bg-uniform-100 overflow-hidden">
+                            <div class="h-full rounded-full bg-gradient-to-l from-emerald-700 to-gold-500 transition-all duration-500" style="width: ${gAvg}%"></div>
                         </div>
                     </div>
                 `;
             }).join('');
 
-            const tbody = document.getElementById('students-leaderboard-body');
-            if (stats.studentSummaries.length === 0) {
-                tbody.innerHTML = `<tr><td colspan="5" class="p-4 text-center text-uniform-500">لا توجد محاولات مسجلة بعد</td></tr>`;
-            } else {
-                tbody.innerHTML = stats.studentSummaries.map(s => `
-                    <tr class="hover:bg-white">
-                        <td class="p-2.5 font-bold text-uniform-900">${s.name}</td>
-                        <td class="p-2.5 text-uniform-700">${s.grade}</td>
-                        <td class="p-2.5 font-bold text-uniform-600">${s.hasAttempts ? s.avgPre + '%' : '-'}</td>
-                        <td class="p-2.5 font-extrabold text-emerald-700">${s.hasAttempts ? s.avgBest + '%' : '-'}</td>
-                        <td class="p-2.5 font-extrabold text-amber-700">${s.hasAttempts ? '+' + s.impact + '%' : '0%'}</td>
+            const segListEl = document.getElementById('segment-performance-list');
+            const segStats = appState.segments
+                .filter(s => gradeFilter === 'all' || s.grade === gradeFilter)
+                .map(s => {
+                    const sAtt = appState.attempts.filter(a => a.segmentId === s.id);
+                    const avg = sAtt.length > 0
+                        ? Math.round(sAtt.reduce((sum, item) => sum + Number(item.score || 0), 0) / sAtt.length)
+                        : 0;
+                    return { ...s, count: sAtt.length, avg };
+                });
+
+            segListEl.innerHTML = segStats.map(item => `
+                <div class="p-3.5 rounded-2xl bg-uniform-50 border border-uniform-100 flex items-center justify-between gap-3">
+                    <div>
+                        <p class="text-sm font-extrabold text-uniform-900 font-quran">${item.surahName} (${item.fromAyah}-${item.toAyah})</p>
+                        <p class="text-xs text-uniform-600 font-semibold">${item.grade} • ${getTermLabel(item.term)} • ${item.count} محاولة</p>
+                    </div>
+                    <span class="px-3 py-1 rounded-xl text-sm font-extrabold ${item.avg >= 80 ? 'bg-emerald-100 text-emerald-800' : 'bg-amber-100 text-amber-800'}">
+                        ${item.avg}%
+                    </span>
+                </div>
+            `).join('');
+
+            const tbody = document.getElementById('students-stats-tbody');
+            if (studentsList.length === 0) {
+                tbody.innerHTML = `<tr><td colspan="6" class="py-8 text-center text-uniform-500 font-bold">لا توجد بيانات تسميع مسجلة حتى الآن.</td></tr>`;
+                return;
+            }
+
+            tbody.innerHTML = studentsList.map(s => {
+                const dateFormatted = s.lastTimestamp
+                    ? new Date(s.lastTimestamp).toLocaleDateString('ar-BH', { year: 'numeric', month: 'short', day: 'numeric' })
+                    : '-';
+                return `
+                    <tr class="hover:bg-uniform-50/70 transition">
+                        <td class="py-3 px-4 font-extrabold text-uniform-900">${s.name}</td>
+                        <td class="py-3 px-4 text-uniform-700 font-semibold">${s.grade}</td>
+                        <td class="py-3 px-4 font-bold text-uniform-800">${s.attemptsCount}</td>
+                        <td class="py-3 px-4">
+                            <span class="px-2.5 py-1 rounded-lg text-xs font-extrabold ${s.avgScore >= 80 ? 'bg-emerald-100 text-emerald-800' : 'bg-amber-100 text-amber-800'}">
+                                ${s.avgScore}%
+                            </span>
+                        </td>
+                        <td class="py-3 px-4 font-extrabold text-emerald-700">${s.bestScore}%</td>
+                        <td class="py-3 px-4 text-xs text-uniform-500 font-semibold">${dateFormatted}</td>
                     </tr>
-                `).join('');
+                `;
+            }).join('');
+        }
+
+        function getTeacherPin() {
+            try {
+                const saved = localStorage.getItem(STORAGE_KEYS.TEACHER_PIN);
+                return (saved && saved.trim()) ? saved.trim() : TEACHER_DEFAULT_PIN;
+            } catch (e) {
+                return TEACHER_DEFAULT_PIN;
             }
         }
 
-        // =========================================================================
-        // 10. صلاحيات المعلمة فقط
-        // =========================================================================
-        function getTeacherPin() {
-            return readPersistentEntry(STORAGE_KEYS.TEACHER_PIN) || '1234';
+        function normalizePinDigits(str) {
+            return (str || '').trim().replace(/[٠-٩]/g, d => '٠١٢٣٤٥٦٧٨٩'.indexOf(d));
         }
 
-        function unlockTeacherPanel(event) {
-            event.preventDefault();
-            const rawInput = document.getElementById('teacher-pin-input').value.trim();
-            const normalizedPin = toEnglishDigits(rawInput);
+        function updateTeacherLockUI() {
+            const lockScreen = document.getElementById('teacher-lock-screen');
+            const dashContent = document.getElementById('teacher-dashboard-content');
+            const pinInput = document.getElementById('teacher-pin-input');
 
-            if (normalizedPin === getTeacherPin()) {
-                appState.isTeacherUnlocked = true;
-                document.getElementById('teacher-lock-screen').classList.add('hidden');
-                document.getElementById('teacher-dashboard').classList.remove('hidden');
-                document.getElementById('teacher-pin-input').value = '';
-                renderCustomSegmentsInTeacher();
-                showToast('✅ تم فتح لوحة المعلمة.', 'success');
+            if (appState.teacherUnlocked) {
+                lockScreen?.classList.add('hidden');
+                dashContent?.classList.remove('hidden');
             } else {
-                showToast('❌ رمز الدخول غير صحيح. الرمز الافتراضي هو 1234 أو ١٢٣٤.', 'error');
+                lockScreen?.classList.remove('hidden');
+                dashContent?.classList.add('hidden');
+                if (pinInput) pinInput.value = '';
+            }
+        }
+
+        function handleTeacherUnlock(event) {
+            event.preventDefault();
+            const input = document.getElementById('teacher-pin-input');
+            const entered = normalizePinDigits(input.value);
+            const expected = normalizePinDigits(getTeacherPin());
+
+            if (entered === expected) {
+                appState.teacherUnlocked = true;
+                updateTeacherLockUI();
+                renderTeacherSegmentsList();
+                showToast('مرحباً بكِ في لوحة المعلمة 🌷', 'success');
+            } else {
+                showToast('رمز الدخول غير صحيح، يرجى المحاولة مرة أخرى.', 'error');
+                input.focus();
             }
         }
 
         function lockTeacherPanel() {
-            appState.isTeacherUnlocked = false;
-            document.getElementById('teacher-dashboard').classList.add('hidden');
-            document.getElementById('teacher-lock-screen').classList.remove('hidden');
+            appState.teacherUnlocked = false;
+            updateTeacherLockUI();
+            showToast('تم قفل لوحة المعلمة.', 'info');
         }
 
-        function changeTeacherPin() {
-            const rawNew = document.getElementById('new-teacher-pin').value.trim();
-            const cleanNew = toEnglishDigits(rawNew);
-            if (!cleanNew || cleanNew.length < 4) {
-                showToast('يرجى إدخال رمز جديد مكون من 4 أرقام على الأقل.', 'error');
+        function handleAddSegment(event) {
+            event.preventDefault();
+            if (!appState.teacherUnlocked) {
+                showToast('يرجى إدخال رمز المعلمة أولاً.', 'error');
                 return;
             }
-            writePersistentEntry(STORAGE_KEYS.TEACHER_PIN, cleanNew);
-            document.getElementById('new-teacher-pin').value = '';
-            showToast('✅ تم تحديث رمز دخول المعلمة بنجاح.', 'success');
-        }
-
-        function populateSurahsDropdown() {
-            const select = document.getElementById('new-seg-surah');
-            select.innerHTML = QURAN_SURAHS.map(s => `<option value="${s.n}">${s.n}. سورة ${s.name} (${s.a} آية)</option>`).join('');
-            updateMaxAyahHint();
-        }
-
-        function updateMaxAyahHint() {
-            const surahNum = parseInt(document.getElementById('new-seg-surah').value, 10);
-            const surah = QURAN_SURAHS.find(s => s.n === surahNum);
-            if (surah) {
-                document.getElementById('surah-ayah-count-hint').textContent = `عدد آيات سورة ${surah.name}: ${surah.a} آية.`;
-                document.getElementById('new-seg-from').max = surah.a;
-                document.getElementById('new-seg-to').max = surah.a;
-            }
-        }
-
-        function handleAddCustomSegment(event) {
-            event.preventDefault();
-            if (!appState.isTeacherUnlocked) return;
 
             const grade = document.getElementById('new-seg-grade').value;
-            const surahNum = parseInt(document.getElementById('new-seg-surah').value, 10);
+            const term = parseInt(document.getElementById('new-seg-term').value, 10) || 2;
+            const surahNumber = parseInt(document.getElementById('new-seg-surah-num').value, 10);
+            const surahName = (document.getElementById('new-seg-surah-name').value || '').trim();
             const fromAyah = parseInt(document.getElementById('new-seg-from').value, 10);
             const toAyah = parseInt(document.getElementById('new-seg-to').value, 10);
 
-            const surahObj = QURAN_SURAHS.find(s => s.n === surahNum);
-            if (!surahObj) return;
-
-            if (fromAyah < 1 || toAyah > surahObj.a || fromAyah > toAyah) {
-                showToast(`يرجى إدخال أرقام آيات صحيحة بين 1 و ${surahObj.a}.`, 'error');
+            if (!surahNumber || surahNumber < 1 || surahNumber > 114 || !surahName || !fromAyah || !toAyah || fromAyah > toAyah) {
+                showToast('يرجى التأكد من صحة أرقام السورة والآيات.', 'warning');
                 return;
             }
 
             const newSeg = {
-                id: 'cust-' + Date.now(),
-                surahNumber: surahObj.n,
-                surahName: surahObj.name,
-                fromAyah: fromAyah,
-                toAyah: toAyah,
-                grade: grade,
+                id: `seg-custom-${Date.now()}`,
+                grade,
+                term,
+                surahNumber,
+                surahName: surahName.startsWith('سورة') ? surahName : `سورة ${surahName}`,
+                fromAyah,
+                toAyah,
                 isCustom: true
             };
 
-            const existing = JSON.parse(readPersistentEntry(STORAGE_KEYS.CUSTOM_SEGMENTS) || '[]');
-            existing.push(newSeg);
-            writePersistentEntry(STORAGE_KEYS.CUSTOM_SEGMENTS, JSON.stringify(existing));
-
-            renderCustomSegmentsInTeacher();
+            appState.segments.push(newSeg);
+            persistSegmentsLocally();
+            pushSegmentToCloud(newSeg);
+            renderTeacherSegmentsList();
             renderSegmentsList();
-            showToast(`✅ تمت إضافة مقطع سورة ${surahObj.name} (${fromAyah}-${toAyah}) لصف ${grade}.`, 'success');
+            event.target.reset();
+            showToast('تمت إضافة المقطع الجديد بنجاح ✅', 'success');
         }
 
-        function renderCustomSegmentsInTeacher() {
-            const listEl = document.getElementById('custom-segments-list');
-            const custom = JSON.parse(readPersistentEntry(STORAGE_KEYS.CUSTOM_SEGMENTS) || '[]');
-            if (custom.length === 0) {
-                listEl.innerHTML = '<p class="text-xs text-uniform-500">لا توجد مقاطع مضافة يدوياً حتى الآن.</p>';
-                return;
+        function deleteCustomSegment(segmentId) {
+            if (!appState.teacherUnlocked) return;
+            appState.segments = appState.segments.filter(s => s.id !== segmentId);
+            persistSegmentsLocally();
+            deleteSegmentFromCloud(segmentId);
+            if (appState.selectedSegment?.id === segmentId) {
+                appState.selectedSegment = null;
+                document.getElementById('workspace-container')?.classList.add('hidden');
             }
-            listEl.innerHTML = custom.map(c => `
-                <div class="flex items-center justify-between bg-uniform-50 px-3 py-2 rounded-xl border border-uniform-200 text-xs">
-                    <div>
-                        <strong class="text-uniform-900">سورة ${c.surahName} (${c.fromAyah} - ${c.toAyah})</strong>
-                        <span class="text-emerald-700 font-bold mr-2">[${c.grade}]</span>
-                    </div>
-                    <button type="button" onclick="deleteCustomSegment('${c.id}')" class="text-red-600 hover:text-red-800 font-bold px-2 py-1">حذف</button>
-                </div>
-            `).join('');
-        }
-
-        function deleteCustomSegment(segId) {
-            if (!appState.isTeacherUnlocked) return;
-            let custom = JSON.parse(readPersistentEntry(STORAGE_KEYS.CUSTOM_SEGMENTS) || '[]');
-            custom = custom.filter(c => c.id !== segId);
-            writePersistentEntry(STORAGE_KEYS.CUSTOM_SEGMENTS, JSON.stringify(custom));
-            renderCustomSegmentsInTeacher();
+            renderTeacherSegmentsList();
             renderSegmentsList();
             showToast('تم حذف المقطع المضاف.', 'info');
         }
 
-        function exportStatsCSV() {
-            if (!appState.isTeacherUnlocked) return;
-            const stats = calculateStatistics();
+        function renderTeacherSegmentsList() {
+            const container = document.getElementById('teacher-segments-list');
+            if (!container) return;
 
-            const rows = [
-                ['رفيقة الحفظ - مدرسة مدينة عيسى الابتدائية الإعدادية للبنات'],
-                ['تاريخ التقرير', new Date().toLocaleDateString('ar-BH')],
-                [],
-                ['المؤشرات العامة', 'القيمة'],
-                ['عدد الزيارات', stats.visits],
-                ['عدد الطالبات المسجلات', stats.totalStudents],
-                ['متوسط الأداء القبلي (%)', stats.avgPreOverall + '%'],
-                ['متوسط التقدم / أعلى نتيجة (%)', stats.avgProgress + '%'],
-                ['مؤشر قياس الأثر (%)', stats.impactScore + '%'],
-                [],
-                ['توزيع الصفوف', 'عدد الطالبات'],
-                ['سادس ابتدائي', stats.gradeCounts['سادس ابتدائي']],
-                ['أول إعدادي', stats.gradeCounts['أول إعدادي']],
-                ['ثاني إعدادي', stats.gradeCounts['ثاني إعدادي']],
-                ['ثالث إعدادي', stats.gradeCounts['ثالث إعدادي']],
-                [],
-                ['اسم الطالبة', 'الصف الدراسي', 'الأداء القبلي (%)', 'أعلى نتيجة (%)', 'قياس الأثر (%)']
-            ];
+            container.innerHTML = appState.segments.map(seg => `
+                <div class="p-3.5 rounded-2xl border border-uniform-200 bg-uniform-50 flex items-center justify-between gap-2">
+                    <div>
+                        <p class="text-sm font-extrabold text-uniform-900 font-quran">${seg.surahName} (${seg.fromAyah}-${seg.toAyah})</p>
+                        <p class="text-xs text-uniform-600 font-semibold">${seg.grade} • ${getTermLabel(seg.term)}</p>
+                    </div>
+                    ${seg.isCustom
+                        ? `<button type="button" onclick="deleteCustomSegment('${seg.id}')" class="px-2.5 py-1 rounded-lg bg-red-100 hover:bg-red-200 text-red-700 text-xs font-bold transition">حذف</button>`
+                        : `<span class="px-2 py-0.5 rounded-md bg-white text-uniform-500 text-[11px] font-bold border border-uniform-200">مقرر</span>`
+                    }
+                </div>
+            `).join('');
+        }
 
-            stats.studentSummaries.forEach(s => {
-                rows.push([
-                    s.name,
-                    s.grade,
-                    s.hasAttempts ? s.avgPre + '%' : '0%',
-                    s.hasAttempts ? s.avgBest + '%' : '0%',
-                    s.hasAttempts ? s.impact + '%' : '0%'
-                ]);
-            });
+        function exportStatsToCSV() {
+            if (!appState.teacherUnlocked) {
+                showToast('غير مسموح بالتصدير قبل فتح لوحة المعلمة.', 'error');
+                return;
+            }
+            if (!appState.attempts || appState.attempts.length === 0) {
+                showToast('لا توجد نتائج تسميع لتصديرها.', 'warning');
+                return;
+            }
 
-            const csvContent = '\uFEFF' + rows.map(r => r.map(cell => `"${String(cell).replace(/"/g, '""')}"`).join(',')).join('\n');
+            const headers = ['اسم الطالبة', 'الصف الدراسي', 'الفصل الدراسي', 'المقطع', 'نسبة الدقة (%)', 'التاريخ والوقت'];
+            const rows = appState.attempts.map(a => [
+                `"${(a.studentName || '').replace(/"/g, '""')}"`,
+                `"${(a.studentGrade || '').replace(/"/g, '""')}"`,
+                `"${getTermLabel(a.term)}"`,
+                `"${(a.segmentTitle || '').replace(/"/g, '""')}"`,
+                `${a.score}%`,
+                `"${new Date(a.timestamp).toLocaleString('ar-BH')}"`
+            ]);
+
+            const csvContent = '\uFEFF' + [headers.join(','), ...rows.map(r => r.join(','))].join('\n');
             const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
             const url = URL.createObjectURL(blob);
-
-            const link = document.createElement('a');
-            link.href = url;
-            link.setAttribute('download', `رفيقة_الحفظ_الإحصائيات_${new Date().toISOString().slice(0, 10)}.csv`);
-            document.body.appendChild(link);
-            link.click();
-            document.body.removeChild(link);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `rafiqat-alhifz-stats-${new Date().toISOString().slice(0, 10)}.csv`;
+            a.click();
             URL.revokeObjectURL(url);
-
-            showToast('📥 تم تنزيل ملف الإحصائيات وقياس الأثر (CSV).', 'success');
+            showToast('تم تحميل ملف الإحصائيات بصيغة CSV 📥', 'success');
         }
 
-        function openResetConfirmModal() {
-            if (!appState.isTeacherUnlocked) return;
-            document.getElementById('reset-modal').classList.remove('hidden');
+        async function resetAllAppData() {
+            if (!appState.teacherUnlocked) return;
+            const confirmed = confirm('هل أنتِ متأكدة من تصفير جميع سجلات التسميع؟ لا يمكن التراجع عن هذا الإجراء.');
+            if (!confirmed) return;
+
+            appState.attempts = [];
+            persistAttemptsLocally();
+
+            const baseUrl = getNormalizedCloudBaseUrl();
+            if (baseUrl) {
+                try {
+                    await fetch(`${baseUrl}/rafiqat_alhifz/attempts.json`, { method: 'DELETE' });
+                } catch (e) {}
+            }
+
+            updateWorkspaceBestScore();
+            if (appState.currentView === 'stats') renderStatisticsDashboard();
+            showToast('تم تصفير سجلات التسميع بنجاح.', 'info');
         }
 
-        function closeResetConfirmModal() {
-            document.getElementById('reset-modal').classList.add('hidden');
-        }
-
-        function confirmResetAllData() {
-            if (!appState.isTeacherUnlocked) return;
-            removePersistentEntry(STORAGE_KEYS.STUDENTS_DB);
-            removePersistentEntry(STORAGE_KEYS.VISITS_COUNT);
-            removePersistentEntry(STORAGE_KEYS.CUSTOM_SEGMENTS);
-            removePersistentEntry(STORAGE_KEYS.LAST_STUDENT);
-            removePersistentEntry(STORAGE_KEYS.CURRENT_STUDENT);
-
-            appState.currentStudent = null;
-            clearCurrentStudent();
-            renderCustomSegmentsInTeacher();
-            renderSegmentsList();
-            renderStatisticsDashboard();
-            closeResetConfirmModal();
-            showToast('🗑️ تم تصفير جميع البيانات والعدادات إلى الصفر الفعلي.', 'success');
-        }
-
-        // =========================================================================
-        // 11. التهيئة عند تحميل الصفحة
-        // =========================================================================
-        window.addEventListener('DOMContentLoaded', () => {
-            populateSurahsDropdown();
-            const existingStudent = readStoredStudent();
-            initStudentSession(Boolean(existingStudent));
-            renderSegmentsList();
+        document.addEventListener('DOMContentLoaded', () => {
+            loadInitialData();
+            navigateTo('home');
+            syncFromCloud(false);
         });
     </script>
 </body>
