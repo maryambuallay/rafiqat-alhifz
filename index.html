@@ -781,38 +781,55 @@
 
         const STORAGE_KEYS = {
             STUDENT: 'rafiqat_alhifz_student_v1',
-            SEGMENTS: 'rafiqat_alhifz_segments_v1',
+            SEGMENTS: 'rafiqat_alhifz_segments_v2',
             ATTEMPTS: 'rafiqat_alhifz_attempts_v1',
             CLOUD_URL: 'rafiqat_alhifz_cloud_url_v1',
             TEACHER_PIN: 'rafiqat_alhifz_teacher_pin_v1'
         };
 
         const DEFAULT_SEGMENTS = [
-            // مقاطع الفصل الدراسي الأول
+            // ==================== مقاطع الفصل الدراسي الأول ====================
+            // سادس ابتدائي
             { id: 'seg-t1-6-1', grade: 'سادس ابتدائي', term: 1, surahNumber: 69, surahName: 'سورة الحاقة', fromAyah: 1, toAyah: 10, isCustom: false },
-            { id: 'seg-t1-6-2', grade: 'سادس ابتدائي', term: 1, surahNumber: 78, surahName: 'سورة النبأ', fromAyah: 1, toAyah: 16, isCustom: false },
-            { id: 'seg-t1-7-1', grade: 'أول إعدادي', term: 1, surahNumber: 55, surahName: 'سورة الرحمن', fromAyah: 1, toAyah: 16, isCustom: false },
-            { id: 'seg-t1-7-2', grade: 'أول إعدادي', term: 1, surahNumber: 67, surahName: 'سورة الملك', fromAyah: 1, toAyah: 11, isCustom: false },
-            { id: 'seg-t1-8-1', grade: 'ثاني إعدادي', term: 1, surahNumber: 36, surahName: 'سورة يس', fromAyah: 1, toAyah: 12, isCustom: false },
-            { id: 'seg-t1-8-2', grade: 'ثاني إعدادي', term: 1, surahNumber: 48, surahName: 'سورة الفتح', fromAyah: 1, toAyah: 6, isCustom: false },
-            { id: 'seg-t1-9-1', grade: 'ثالث إعدادي', term: 1, surahNumber: 50, surahName: 'سورة ق', fromAyah: 16, toAyah: 28, isCustom: false },
-            { id: 'seg-t1-9-2', grade: 'ثالث إعدادي', term: 1, surahNumber: 56, surahName: 'سورة الواقعة', fromAyah: 75, toAyah: 96, isCustom: false },
+            { id: 'seg-t1-6-2', grade: 'سادس ابتدائي', term: 1, surahNumber: 68, surahName: 'سورة القلم', fromAyah: 1, toAyah: 9, isCustom: false },
 
-            // مقاطع الفصل الدراسي الثاني
+            // أول إعدادي
+            { id: 'seg-t1-7-1', grade: 'أول إعدادي', term: 1, surahNumber: 30, surahName: 'سورة الروم', fromAyah: 30, toAyah: 34, isCustom: false },
+            { id: 'seg-t1-7-2', grade: 'أول إعدادي', term: 1, surahNumber: 48, surahName: 'سورة الفتح', fromAyah: 18, toAyah: 21, isCustom: false },
+            { id: 'seg-t1-7-3', grade: 'أول إعدادي', term: 1, surahNumber: 33, surahName: 'سورة الأحزاب', fromAyah: 32, toAyah: 34, isCustom: false },
+            { id: 'seg-t1-7-4', grade: 'أول إعدادي', term: 1, surahNumber: 68, surahName: 'سورة القلم', fromAyah: 1, toAyah: 7, isCustom: false },
+
+            // ثاني إعدادي
+            { id: 'seg-t1-8-1', grade: 'ثاني إعدادي', term: 1, surahNumber: 48, surahName: 'سورة الفتح', fromAyah: 1, toAyah: 7, isCustom: false },
+            { id: 'seg-t1-8-2', grade: 'ثاني إعدادي', term: 1, surahNumber: 2, surahName: 'سورة البقرة', fromAyah: 163, toAyah: 164, isCustom: false },
+            { id: 'seg-t1-8-3', grade: 'ثاني إعدادي', term: 1, surahNumber: 31, surahName: 'سورة لقمان', fromAyah: 33, toAyah: 34, isCustom: false },
+            { id: 'seg-t1-8-4', grade: 'ثاني إعدادي', term: 1, surahNumber: 43, surahName: 'سورة الزخرف', fromAyah: 67, toAyah: 73, isCustom: false },
+
+            // ثالث إعدادي
+            { id: 'seg-t1-9-1', grade: 'ثالث إعدادي', term: 1, surahNumber: 9, surahName: 'سورة التوبة', fromAyah: 38, toAyah: 41, isCustom: false },
+            { id: 'seg-t1-9-2', grade: 'ثالث إعدادي', term: 1, surahNumber: 33, surahName: 'سورة الأحزاب', fromAyah: 56, toAyah: 59, isCustom: false },
+            { id: 'seg-t1-9-3', grade: 'ثالث إعدادي', term: 1, surahNumber: 22, surahName: 'سورة الحج', fromAyah: 1, toAyah: 7, isCustom: false },
+            { id: 'seg-t1-9-4', grade: 'ثالث إعدادي', term: 1, surahNumber: 66, surahName: 'سورة التحريم', fromAyah: 6, toAyah: 8, isCustom: false },
+
+            // ==================== مقاطع الفصل الدراسي الثاني ====================
+            // سادس ابتدائي
             { id: 'seg-t2-6-1', grade: 'سادس ابتدائي', term: 2, surahNumber: 2, surahName: 'سورة البقرة', fromAyah: 197, toAyah: 197, isCustom: false },
             { id: 'seg-t2-6-2', grade: 'سادس ابتدائي', term: 2, surahNumber: 61, surahName: 'سورة الصف', fromAyah: 10, toAyah: 13, isCustom: false },
             { id: 'seg-t2-6-3', grade: 'سادس ابتدائي', term: 2, surahNumber: 25, surahName: 'سورة الفرقان', fromAyah: 63, toAyah: 67, isCustom: false },
+
+            // أول إعدادي
             { id: 'seg-t2-7-1', grade: 'أول إعدادي', term: 2, surahNumber: 31, surahName: 'سورة لقمان', fromAyah: 17, toAyah: 19, isCustom: false },
             { id: 'seg-t2-7-2', grade: 'أول إعدادي', term: 2, surahNumber: 25, surahName: 'سورة الفرقان', fromAyah: 27, toAyah: 31, isCustom: false },
+
+            // ثاني إعدادي
             { id: 'seg-t2-8-1', grade: 'ثاني إعدادي', term: 2, surahNumber: 2, surahName: 'سورة البقرة', fromAyah: 183, toAyah: 185, isCustom: false },
             { id: 'seg-t2-8-2', grade: 'ثاني إعدادي', term: 2, surahNumber: 48, surahName: 'سورة الفتح', fromAyah: 29, toAyah: 29, isCustom: false },
-            { id: 'seg-t2-9-1', grade: 'ثالث إعدادي', term: 2, surahNumber: 53, surahName: 'سورة النجم', fromAyah: 26, toAyah: false },
+
+            // ثالث إعدادي
+            { id: 'seg-t2-9-1', grade: 'ثالث إعدادي', term: 2, surahNumber: 53, surahName: 'سورة النجم', fromAyah: 26, toAyah: 32, isCustom: false },
             { id: 'seg-t2-9-2', grade: 'ثالث إعدادي', term: 2, surahNumber: 39, surahName: 'سورة الزمر', fromAyah: 71, toAyah: 75, isCustom: false },
             { id: 'seg-t2-9-3', grade: 'ثالث إعدادي', term: 2, surahNumber: 22, surahName: 'سورة الحج', fromAyah: 26, toAyah: 30, isCustom: false }
-        ].map(item => ({
-            ...item,
-            toAyah: item.id === 'seg-t2-9-1' ? 32 : item.toAyah
-        }));
+        ];
 
         const appState = {
             currentView: 'home',
@@ -866,6 +883,10 @@
 
         function loadInitialData() {
             try {
+                localStorage.removeItem('rafiqat_alhifz_segments_v1');
+            } catch (e) {}
+
+            try {
                 const savedCloud = localStorage.getItem(STORAGE_KEYS.CLOUD_URL);
                 appState.cloudUrl = (savedCloud && savedCloud.trim()) ? savedCloud.trim() : DEFAULT_CLOUD_DB_URL;
                 const cloudInput = document.getElementById('cloud-sync-url-input');
@@ -886,13 +907,10 @@
                 const rawSegments = localStorage.getItem(STORAGE_KEYS.SEGMENTS);
                 if (rawSegments) {
                     const parsedSegments = JSON.parse(rawSegments);
-                    if (Array.isArray(parsedSegments) && parsedSegments.length > 0) {
-                        const existingIds = new Set(parsedSegments.map(s => s.id));
-                        const mergedDefaults = DEFAULT_SEGMENTS.filter(d => !existingIds.has(d.id));
-                        appState.segments = [...parsedSegments, ...mergedDefaults];
-                    } else {
-                        appState.segments = [...DEFAULT_SEGMENTS];
-                    }
+                    const customOnly = Array.isArray(parsedSegments)
+                        ? parsedSegments.filter(s => s && s.isCustom)
+                        : [];
+                    appState.segments = [...DEFAULT_SEGMENTS, ...customOnly];
                 } else {
                     appState.segments = [...DEFAULT_SEGMENTS];
                 }
@@ -1009,12 +1027,10 @@
                     const cloudSegmentsData = await segmentsRes.json();
                     if (cloudSegmentsData && typeof cloudSegmentsData === 'object') {
                         const cloudSegList = Object.values(cloudSegmentsData).filter(s => s && s.id && s.isCustom);
-                        const baseIds = new Set(DEFAULT_SEGMENTS.map(d => d.id));
                         const customMap = new Map();
                         appState.segments.filter(s => s.isCustom).forEach(s => customMap.set(s.id, s));
                         cloudSegList.forEach(s => customMap.set(s.id, s));
-                        const defaultsOnly = appState.segments.filter(s => baseIds.has(s.id));
-                        appState.segments = [...defaultsOnly, ...Array.from(customMap.values())];
+                        appState.segments = [...DEFAULT_SEGMENTS, ...Array.from(customMap.values())];
                         persistSegmentsLocally();
                     }
                 }
